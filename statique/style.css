@@ -124,3 +124,4 @@ details.theme[open] summary::after { content: " ▴"; }
 .ligne-programme { border-left: 4px solid var(--couleur); padding: .1rem 0 .1rem .9rem; margin: 1rem 0; }
 .ligne-programme h3 { margin-top: 0; }
 .ligne-programme h3 a { color: var(--texte); text-decoration: none; }
+.note-statut { background: var(--fond); border-left: 3px solid var(--accent); padding: .5rem .8rem; font-size: .9rem; }

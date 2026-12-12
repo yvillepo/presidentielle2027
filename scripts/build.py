@@ -346,8 +346,11 @@ def section_programme(fiche):
                 if fiche.get("programme_officiel_url") else "")
     statut = ""
     if fiche.get("statut", "inconnu") != "inconnu":
-        statut = (f'<p class="statut">Statut : <strong>{escape(fiche["statut"])}</strong> '
+        libelle = {"candidat déclaré": "candidature déclarée", "a renoncé": "candidature retirée"}.get(fiche["statut"], fiche["statut"])
+        statut = (f'<p class="statut">Statut : <strong>{escape(libelle)}</strong> '
                   f'(<a href="{escape(fiche["statut_source_url"])}">source</a>)</p>')
+    if fiche.get("note"):
+        statut += f'<p class="note-statut">{escape(fiche["note"])}</p>'
     sans = (f'<p class="note">Aucune proposition sourcée trouvée pour : {escape(", ".join(vides))}.</p>'
             if vides else "")
     return f"""<section class="carte">
@@ -442,9 +445,10 @@ def page_methodologie(meta):
   <p>Une IA (Claude, d'Anthropic) cherche sur le web les propositions de chaque personnalité : programme
   officiel, site de campagne, entretiens, discours. Elle les classe par thème en phrases courtes et neutres,
   avec la page d'où vient chaque proposition.</p>
-  <p>Un contrôle automatique supprime ensuite toute proposition dont la source ne fait pas partie des pages
-  que l'IA a réellement consultées. Chaque fiche est refaite environ une fois par semaine. Les mêmes
-  consignes s'appliquent à tous les candidats.</p>
+  <p>Chaque proposition est vérifiée : elle doit figurer sur une page réellement lue (presse nationale ou site
+  officiel du candidat), et la page est citée. Les sites de synthèse non officiels ne sont pas utilisés. Quand un
+  article ne peut pas être lu, ses informations ne sont pas reprises. Les mêmes consignes s'appliquent à tous
+  les candidats, et une fiche peut donc être plus courte qu'une autre si moins d'informations vérifiables existent.</p>
   <p>Une IA peut malgré tout mal résumer une page : en cas de doute, la source fait foi.</p>
 </section>
 <section class="carte">

@@ -1,0 +1,1845 @@
+{
+ "candidats": {
+  "Arthaud": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.franceinfo.fr/politique/nathalie-arthaud/presidentielle-2027-nathalie-arthaud-porte-parole-de-lutte-ouvriere-annonce-sa-candidature_7665874.html",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [],
+    "Pouvoir d'achat et fiscalité": [],
+    "Retraites et protection sociale": [],
+    "Santé": [],
+    "Éducation et jeunesse": [],
+    "Écologie et énergie": [],
+    "Sécurité et justice": [],
+    "Immigration": [],
+    "Europe et international": [],
+    "Institutions et démocratie": []
+   },
+   "note": "Les articles lisibles présentent les mesures défendues par Lutte ouvrière sans les attribuer nommément à la candidate : aucune proposition n'est donc reprise ici pour l'instant.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Attal": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-il-faut-une-reforme-constitutionnelle-profonde-pour-mieux-partager-le-pouvoir-defend-gabriel-attal-au-20-heures-de-france-2_8172656.html",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Vise un retour à zéro déficit en dix ans au maximum, avec 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses sociales.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     },
+     {
+      "texte": "Veut faire de la France la première puissance européenne en intelligence artificielle.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     },
+     {
+      "texte": "Propose des taxes européennes ciblées sur les produits chinois vendus à perte (acier, voitures électriques, panneaux solaires).",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     },
+     {
+      "texte": "Défend une préférence européenne dans la commande publique et des clauses miroirs dans les accords commerciaux.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [],
+    "Retraites et protection sociale": [],
+    "Santé": [],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Propose de rétablir le certificat d'études à l'entrée en 6e.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
+      "source_titre": "Présidentielle : retour du certificat d'études, revalorisation des salaires… Ce que propose Gabriel Attal pour l'école (LCP)",
+      "date": "2026-08-25"
+     },
+     {
+      "texte": "Veut rendre le brevet des collèges obligatoire pour entrer en seconde.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
+      "source_titre": "Présidentielle : retour du certificat d'études, revalorisation des salaires… Ce que propose Gabriel Attal pour l'école (LCP)",
+      "date": "2026-08-25"
+     },
+     {
+      "texte": "Vise moins de 20 élèves par classe à l'école primaire.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
+      "source_titre": "Présidentielle : retour du certificat d'études, revalorisation des salaires… Ce que propose Gabriel Attal pour l'école (LCP)",
+      "date": "2026-08-25"
+     },
+     {
+      "texte": "Propose de revaloriser les enseignants de 200 euros net par mois, jusqu'à 500 euros net en milieu de carrière.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-retour-du-certificat-d-etudes-revalorisation-des-salaires-ce-que-propose",
+      "source_titre": "Présidentielle : retour du certificat d'études, revalorisation des salaires… Ce que propose Gabriel Attal pour l'école (LCP)",
+      "date": "2026-08-25"
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Veut tripler le rythme de baisse des émissions d'ici 2030, de 1,8 % à 5 % par an.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     },
+     {
+      "texte": "Propose un endettement européen commun pour l'adaptation climatique et davantage d'interconnexions énergétiques.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     }
+    ],
+    "Sécurité et justice": [],
+    "Immigration": [
+     {
+      "texte": "Veut empêcher qu'un État européen décide seul de régularisations massives de personnes en situation irrégulière.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Propose de bâtir des « États-Unis d'Europe » autour d'un noyau dur de pays volontaires.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     },
+     {
+      "texte": "Propose un président européen élu au suffrage universel, sans créer d'institution supplémentaire.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     },
+     {
+      "texte": "Soutient la saisie des avoirs russes gelés pour financer l'effort militaire ukrainien.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal (Toute l'Europe)",
+      "date": "2026-12-03"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Propose une réforme constitutionnelle profonde pour mieux partager le pouvoir, notamment avec les collectivités territoriales.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-il-faut-une-reforme-constitutionnelle-profonde-pour-mieux-partager-le-pouvoir-defend-gabriel-attal-au-20-heures-de-france-2_8172656.html",
+      "source_titre": "Présidentielle 2027 : « Il faut une réforme constitutionnelle profonde, pour mieux partager le pouvoir », défend Gabriel Attal (franceinfo)",
+      "date": "2026-09-01"
+     }
+    ]
+   },
+   "note": "",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Dupont-Aignan": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.franceinfo.fr/politique/il-faut-mettre-le-smic-net-a-1-600-euros-propose-nicolas-dupont-aignan-au-lendemain-de-la-mobilisation-contre-la-vie-chere_8270444.html",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Propose une baisse massive des charges pour les entreprises qui relocalisent.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut remplacer la politique agricole commune (PAC) par une politique agricole nationale.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut passer en revue les normes françaises et européennes pour en supprimer la moitié en un an.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose de porter le Smic net à 1 600 euros en baissant les charges salariales.",
+      "source_url": "https://www.franceinfo.fr/politique/il-faut-mettre-le-smic-net-a-1-600-euros-propose-nicolas-dupont-aignan-au-lendemain-de-la-mobilisation-contre-la-vie-chere_8270444.html",
+      "source_titre": "« Il faut mettre le smic net à 1 600 euros », propose Nicolas Dupont-Aignan (franceinfo)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Retraites et protection sociale": [],
+    "Santé": [],
+    "Éducation et jeunesse": [],
+    "Écologie et énergie": [
+     {
+      "texte": "Promet de réduire d'au moins 30 % la facture d'électricité en sortant du marché européen de l'électricité.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut supprimer l'interdiction des moteurs thermiques prévue en 2035.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut supprimer les zones à faibles émissions (ZFE) et les diagnostics de performance énergétique (DPE).",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Veut expulser tous les délinquants étrangers à la fin de leur peine.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Propose que les détenus paient leur détention.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Veut déployer l'armée aux frontières pour bloquer les entrées illégales.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut dénoncer l'accord de 1968 avec l'Algérie.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Propose qu'aucune aide sociale ne soit versée aux étrangers avant cinq ans de présence régulière.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Veut cesser de verser chaque année dix milliards d'euros nets à l'Union européenne.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Propose de rétablir des droits de douane nationaux et de dénoncer les accords de libre-échange.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Propose de quitter le commandement militaire intégré de l'OTAN.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut que le droit national redevienne supérieur au droit européen.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Veut convoquer cinq référendums sur les principales réformes du quinquennat.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Propose un référendum d'initiative citoyenne à partir d'un million de signatures.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Propose d'annuler une élection si les bulletins blancs dépassent 50 %.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     },
+     {
+      "texte": "Veut supprimer les conseils régionaux.",
+      "source_url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+      "source_titre": "Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France ! (Debout la France)",
+      "date": "2025-09-25"
+     }
+    ]
+   },
+   "note": "",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Glucksmann": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.france24.com/fr/france/20260823-rapha%C3%ABl-glucksmann-annonce-sa-candidature-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Défend une préférence européenne dans la commande publique et un « Buy European Act » (défense, transition écologique, numérique).",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     },
+     {
+      "texte": "Propose un plan européen pour l'intelligence artificielle, des puces au cloud.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     },
+     {
+      "texte": "Propose un livret de souveraineté écologique et sociale fusionnant Livret A et LDDS, avec un plafond doublé et un taux de 2,5 %.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Propose un mécanisme européen de réaction rapide face aux importations massives (quotas, droits de douane).",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose de baisser les prélèvements sociaux sur les salaires en taxant davantage les très gros héritages.",
+      "source_url": "https://www.france24.com/fr/france/20260823-rapha%C3%ABl-glucksmann-annonce-sa-candidature-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
+      "source_titre": "Raphaël Glucksmann annonce sa candidature à la présidentielle de 2027 (France 24)",
+      "date": "2026-08-23"
+     },
+     {
+      "texte": "Propose une contribution exceptionnelle, sur une année, de 5 % des patrimoines supérieurs à 100 millions d'euros.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Propose un chèque énergie exceptionnel de 500 euros pour 6 millions de familles.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Propose une location sociale d'un million de voitures électriques sur cinq ans, à 100 euros par mois sans apport.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     }
+    ],
+    "Retraites et protection sociale": [],
+    "Santé": [],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Propose d'abroger Parcoursup.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "source_titre": "Présidentielle 2027 : « Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques » (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose d'augmenter les salaires des enseignants d'au moins 10 %, et jusqu'à 25 % en milieu de carrière.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "source_titre": "Présidentielle 2027 : « Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques » (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut conditionner les aides publiques aux écoles privées à la mixité sociale.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "source_titre": "Présidentielle 2027 : « Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques » (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Annonce un « plan de sauvetage de l'école publique ».",
+      "source_url": "https://www.france24.com/fr/france/20260823-rapha%C3%ABl-glucksmann-annonce-sa-candidature-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
+      "source_titre": "Raphaël Glucksmann annonce sa candidature à la présidentielle de 2027 (France 24)",
+      "date": "2026-08-23"
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Promet 200 milliards d'euros d'investissements publics pour la transition écologique.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Propose un plan des 100 premiers jours pour sortir des énergies fossiles.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Propose une loi de programmation écologique sur le modèle de la loi de programmation militaire.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Propose un pass mobilité à 1 euro par jour pour les moins de 25 ans.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Veut une présence continue de la police sur le terrain.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "source_titre": "Présidentielle 2027 : « Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques » (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Veut mettre fin à l'externalisation de l'asile.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     },
+     {
+      "texte": "A proposé une force européenne de sauvetage en mer.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Propose une architecture de sécurité européenne fondée sur l'extension du parapluie nucléaire français.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     },
+     {
+      "texte": "Veut que l'UE saisisse les plus de 210 milliards d'euros d'avoirs russes gelés pour financer la résistance ukrainienne.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     },
+     {
+      "texte": "Propose aux États de l'UE un « pacte de souveraineté » contre les dépendances sécuritaire, énergétique, industrielle et technologique.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     },
+     {
+      "texte": "Propose d'étendre le vote à la majorité qualifiée au Conseil de l'UE.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann (Toute l'Europe)",
+      "date": "2026-12-08"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Veut inscrire la « République écologique » à l'article 1er de la Constitution.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+      "source_titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table (Public Sénat)",
+      "date": "2026-11-09"
+     },
+     {
+      "texte": "Veut interdire la publicité microciblée sur les réseaux sociaux.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "source_titre": "Présidentielle 2027 : « Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques » (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose de garantir le budget de l'audiovisuel public sur cinq ans.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "source_titre": "Présidentielle 2027 : « Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques » (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ]
+   },
+   "note": "Candidat du Parti socialiste et de Place publique, désigné par la primaire du 11 octobre 2026.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Le Pen": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Présente un plan de 140 milliards d'euros d'économies nettes d'ici 2032.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     },
+     {
+      "texte": "Vise un déficit public sous 3 % du PIB dès 2030.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     },
+     {
+      "texte": "Propose de baisser les impôts de production et de simplifier les normes.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)",
+      "date": "2026-11-17"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose de baisser les impôts de 30 milliards d'euros.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     }
+    ],
+    "Retraites et protection sociale": [
+     {
+      "texte": "Propose un départ à la retraite entre 60 et 62 ans, par paliers selon l'âge d'entrée dans la vie active.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)",
+      "date": "2026-11-17"
+     },
+     {
+      "texte": "Veut abroger la réforme Borne au 1er janvier 2028.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)",
+      "date": "2026-11-17"
+     },
+     {
+      "texte": "Propose un pilier de retraite par capitalisation obligatoire.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)",
+      "date": "2026-11-17"
+     },
+     {
+      "texte": "Propose de porter la décote à 5 % par trimestre manquant, dans la limite de 50 %.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)",
+      "date": "2026-11-17"
+     }
+    ],
+    "Santé": [],
+    "Éducation et jeunesse": [],
+    "Écologie et énergie": [
+     {
+      "texte": "Veut cesser les subventions à perte aux énergies intermittentes comme le solaire et l'éolien.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     },
+     {
+      "texte": "Fixe un objectif de neutralité carbone avant 2050.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     }
+    ],
+    "Sécurité et justice": [],
+    "Immigration": [
+     {
+      "texte": "Place la « priorité nationale » au cœur de son programme pour 2027.",
+      "source_url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/lens/marine-le-pen-fait-sa-rentree-politique-a-henin-beaumont-et-met-la-priorite-nationale-au-c-ur-de-son-programme-pour-la-presidentielle-de-2027-3416348.html",
+      "source_titre": "Marine Le Pen fait sa rentrée politique à Hénin-Beaumont et met « la priorité nationale » au cœur de son programme (France 3)",
+      "date": "2026-09-13"
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Veut baisser nettement la contribution de la France au budget de l'Union européenne.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Propose d'inscrire une règle d'or budgétaire dans la Constitution par référendum.",
+      "source_url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+      "source_titre": "« 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen (France 24)",
+      "date": "2026-10-06"
+     },
+     {
+      "texte": "Propose un référendum sur sa réforme des retraites si elle n'obtient pas de majorité absolue.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+      "source_titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)",
+      "date": "2026-11-17"
+     }
+    ]
+   },
+   "note": "Selon Public Sénat (11 décembre 2026), sa capacité à se présenter reste incertaine, dans l'attente de l'examen de son pourvoi en cassation.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Lisnard": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Veut réduire la dépense publique de 200 milliards d'euros sur le quinquennat.",
+      "source_url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "source_titre": "Présidentielle 2027 : David Lisnard se pose en « meilleur antidote aux extrêmes » (France 24)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Propose une réduction drastique de l'administration et du code du travail.",
+      "source_url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "source_titre": "Présidentielle 2027 : David Lisnard se pose en « meilleur antidote aux extrêmes » (France 24)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Veut mettre fin aux surtranspositions françaises des textes européens.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Veut recentrer la politique agricole commune sur la souveraineté alimentaire et les exportations.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [],
+    "Retraites et protection sociale": [
+     {
+      "texte": "Propose une désindexation « partielle et provisoire » des retraites supérieures à 2 200 euros.",
+      "source_url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "source_titre": "Présidentielle 2027 : David Lisnard se pose en « meilleur antidote aux extrêmes » (France 24)",
+      "date": "2026-12-10"
+     }
+    ],
+    "Santé": [
+     {
+      "texte": "Évoque une Sécurité sociale inspirée du modèle des Pays-Bas, où l'assurance santé est gérée par des assureurs privés.",
+      "source_url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "source_titre": "Présidentielle 2027 : David Lisnard se pose en « meilleur antidote aux extrêmes » (France 24)",
+      "date": "2026-12-10"
+     }
+    ],
+    "Éducation et jeunesse": [],
+    "Écologie et énergie": [
+     {
+      "texte": "Veut sortir le nucléaire de la réglementation européenne pour stabiliser les tarifs de l'électricité.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Propose des contrats énergétiques de trois à cinq ans pour les entreprises.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Veut rétablir les peines planchers pour les récidivistes.",
+      "source_url": "https://www.lejdd.fr/politique/presidentielle-detenus-incarceres-a-letranger-moins-de-100-000-titres-de-sejour-par-an-le-plan-de-david-lisnard-pour-retablir-lordre-189792",
+      "source_titre": "Présidentielle : détenus incarcérés à l'étranger, moins de 100 000 titres de séjour par an… Le plan de David Lisnard (JDD)",
+      "date": "2026-11-27"
+     },
+     {
+      "texte": "Propose de fixer la responsabilité pénale à 16 ans.",
+      "source_url": "https://www.lejdd.fr/politique/presidentielle-detenus-incarceres-a-letranger-moins-de-100-000-titres-de-sejour-par-an-le-plan-de-david-lisnard-pour-retablir-lordre-189792",
+      "source_titre": "Présidentielle : détenus incarcérés à l'étranger, moins de 100 000 titres de séjour par an… Le plan de David Lisnard (JDD)",
+      "date": "2026-11-27"
+     },
+     {
+      "texte": "Propose de transférer des détenus dangereux dans des pays voisins, contre compensation financière.",
+      "source_url": "https://www.lejdd.fr/politique/presidentielle-detenus-incarceres-a-letranger-moins-de-100-000-titres-de-sejour-par-an-le-plan-de-david-lisnard-pour-retablir-lordre-189792",
+      "source_titre": "Présidentielle : détenus incarcérés à l'étranger, moins de 100 000 titres de séjour par an… Le plan de David Lisnard (JDD)",
+      "date": "2026-11-27"
+     },
+     {
+      "texte": "Veut supprimer les réductions automatiques de peine.",
+      "source_url": "https://www.lejdd.fr/politique/presidentielle-detenus-incarceres-a-letranger-moins-de-100-000-titres-de-sejour-par-an-le-plan-de-david-lisnard-pour-retablir-lordre-189792",
+      "source_titre": "Présidentielle : détenus incarcérés à l'étranger, moins de 100 000 titres de séjour par an… Le plan de David Lisnard (JDD)",
+      "date": "2026-11-27"
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Veut ramener le nombre de titres de séjour délivrés à moins de 100 000 par an.",
+      "source_url": "https://www.lejdd.fr/politique/presidentielle-detenus-incarceres-a-letranger-moins-de-100-000-titres-de-sejour-par-an-le-plan-de-david-lisnard-pour-retablir-lordre-189792",
+      "source_titre": "Présidentielle : détenus incarcérés à l'étranger, moins de 100 000 titres de séjour par an… Le plan de David Lisnard (JDD)",
+      "date": "2026-11-27"
+     },
+     {
+      "texte": "Propose un référendum sur l'immigration.",
+      "source_url": "https://www.lejdd.fr/politique/presidentielle-detenus-incarceres-a-letranger-moins-de-100-000-titres-de-sejour-par-an-le-plan-de-david-lisnard-pour-retablir-lordre-189792",
+      "source_titre": "Présidentielle : détenus incarcérés à l'étranger, moins de 100 000 titres de séjour par an… Le plan de David Lisnard (JDD)",
+      "date": "2026-11-27"
+     },
+     {
+      "texte": "Veut retirer la nationalité aux binationaux récemment naturalisés auteurs de délits graves et répétés.",
+      "source_url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+      "source_titre": "Présidentielle 2027 : David Lisnard se pose en « meilleur antidote aux extrêmes » (France 24)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Propose d'allonger la durée de rétention administrative à 24 mois.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Propose un « Traité de démocratisation de l'Europe » renforçant le Parlement européen et le Conseil européen.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Veut conditionner les fonds de cohésion au respect de l'État de droit et des règles anti-corruption.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Veut négocier une dérogation aux règles européennes sur l'asile et l'immigration, sur le modèle danois.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     },
+     {
+      "texte": "Défend la poursuite du soutien militaire à l'Ukraine.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Propose de permettre aux citoyens d'arbitrer par référendum les blocages liés à des règles supranationales.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard (Toute l'Europe)",
+      "date": "2026-12-10"
+     }
+    ]
+   },
+   "note": "",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Mélenchon": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.lalibre.be/international/europe/2026/05/03/jean-luc-melenchon-officialise-sa-candidature-a-la-presidentielle-2027-62WVGQMVUREGHCOMM2PKZ2DE7M/",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Propose un écart de salaire maximal de 1 à 20 dans les entreprises.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut « geler » la part de la dette publique française détenue par la Banque centrale européenne.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut conditionner les aides publiques aux entreprises à des contreparties écologiques et sociales.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose un conseil à la planification écologique chargé de superviser la relocalisation des productions essentielles.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose d'augmenter immédiatement le Smic à 1 700 euros net.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose de bloquer les prix des produits de première nécessité.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut rétablir l'impôt de solidarité sur la fortune (ISF), avec un volet climatique.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose un impôt sur le revenu à 14 tranches et la suppression de la flat tax.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Retraites et protection sociale": [
+     {
+      "texte": "Veut revenir à la retraite à 62 ans, puis rétablir le départ à 60 ans à taux plein avec 40 annuités.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut supprimer les avantages fiscaux de la retraite par capitalisation pour financer la répartition.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose une cotisation sociale élargie aux revenus du capital.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Santé": [
+     {
+      "texte": "Propose de rembourser les séances de psychothérapie pour les moins de 26 ans.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Propose une « conscription citoyenne écologique » obligatoire, rémunérée au Smic.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut mieux financer les repas à un euro.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose de relancer la construction de logements sociaux pour les étudiants et les jeunes travailleurs.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Vise 100 % d'énergies renouvelables au plus tard en 2060, avec une sortie progressive du nucléaire.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Vise une baisse de 65 % des émissions de gaz à effet de serre d'ici 2033.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut inscrire dans la Constitution une « règle verte » et une « règle bleue ».",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut interdire les vols de nuit dans les aéroports français entre 23 heures et 6 heures.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Propose un brevet obligatoire de formation à la lutte contre les discriminations pour les policiers.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose un plan d'un milliard d'euros contre l'islamophobie, l'antisémitisme et toutes les formes de racisme.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Immigration": [],
+    "Europe et international": [
+     {
+      "texte": "Veut quitter immédiatement le commandement intégré de l'OTAN, puis l'organisation par étapes.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Défend un cadre diplomatique pour un cessez-le-feu en Ukraine et le retrait des troupes russes.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Défend la souveraineté de l'État de Palestine sur l'ensemble des territoires occupés depuis 1967.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose un moratoire, voté par le Parlement, sur la libre circulation sans limite des marchandises et des capitaux.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Veut convoquer par référendum une assemblée constituante pour une nouvelle République.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose d'élire l'Assemblée nationale à la proportionnelle.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Veut supprimer les procédures de « votes forcés » comme l'article 49.3.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "source_titre": "Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon (LCP)",
+      "date": "2026-11-06"
+     },
+     {
+      "texte": "Propose le droit de vote à 16 ans, la reconnaissance du vote blanc et le vote obligatoire.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme",
+      "source_titre": "Présidentielle 2027 : avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme (Public Sénat)",
+      "date": "2026-11-06"
+     }
+    ]
+   },
+   "note": "Son programme pour 2027 est une nouvelle version de « L'Avenir en commun » (1 069 mesures selon LFI). Seule une partie est résumée ici.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Philippe": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Veut supprimer 250 000 postes de fonctionnaires sur le quinquennat en ne remplaçant pas un départ à la retraite sur trois.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut revenir sur les 35 heures.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose de baisser de 50 milliards d'euros les impôts de production, financés par une baisse équivalente des aides aux entreprises.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose de limiter l'indemnisation du chômage à 12 mois, sauf pour les seniors.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose d'exonérer de cotisations sociales les salariés qui travaillent deux heures de plus par semaine.",
+      "source_url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe mise sur le travail et la réduction des dépenses publiques (Euronews)",
+      "date": "2026-10-09"
+     },
+     {
+      "texte": "Propose une exonération d'impôt sur le revenu pendant les trois premières années de l'enfant, pour les classes moyennes.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut supprimer les frais de notaire pour le premier achat d'une résidence principale des moins de 35 ans.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     }
+    ],
+    "Retraites et protection sociale": [
+     {
+      "texte": "Propose de porter progressivement l'âge légal de départ à 65 ans et la durée de cotisation à 45 ans.",
+      "source_url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe mise sur le travail et la réduction des dépenses publiques (Euronews)",
+      "date": "2026-10-09"
+     },
+     {
+      "texte": "Propose une dose de capitalisation dans les retraites.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose une allocation familiale de 350 euros par mois dès le premier enfant, dégressive selon le revenu.",
+      "source_url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe mise sur le travail et la réduction des dépenses publiques (Euronews)",
+      "date": "2026-10-09"
+     },
+     {
+      "texte": "Veut confier le pilotage des retraites aux partenaires sociaux, avec une règle d'or d'équilibre.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     }
+    ],
+    "Santé": [
+     {
+      "texte": "Propose trois jours de carence pour tous les arrêts maladie.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     }
+    ],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Propose d'augmenter de 20 % le salaire des enseignants pendant le quinquennat.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut renforcer l'autonomie des établissements scolaires (rythmes, organisation, recrutement).",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose de publier les évaluations de chaque établissement scolaire.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut assumer la sélection à l'université, chaque université choisissant son mode de sélection.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Veut relancer le nucléaire avec 8 réacteurs de plus que les 6 déjà annoncés.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut supprimer l'objectif « zéro artificialisation nette ».",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose un fonds unique d'adaptation au changement climatique doté de 2 milliards d'euros par an.",
+      "source_url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe mise sur le travail et la réduction des dépenses publiques (Euronews)",
+      "date": "2026-10-09"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Veut rétablir les peines plancher.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose de construire 30 000 places de prison.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose de suspendre automatiquement le RSA des délinquants condamnés.",
+      "source_url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe promet « des réformes radicales » (LCP)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut interdire aux magistrats de se syndiquer.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Veut diviser par deux le nombre de titres de séjour délivrés.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose un moratoire sur le regroupement familial.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose des quotas et une immigration choisie sur certains métiers.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+      "source_titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles… Edouard Philippe présente son projet (Public Sénat)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose une liste européenne commune de pays sûrs, dont les ressortissants ne pourraient plus demander l'asile dans l'UE.",
+      "source_url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe mise sur le travail et la réduction des dépenses publiques (Euronews)",
+      "date": "2026-10-09"
+     }
+    ],
+    "Europe et international": [],
+    "Institutions et démocratie": [
+     {
+      "texte": "Prévoit une vingtaine d'ordonnances lors d'une session extraordinaire du Parlement en juillet 2027.",
+      "source_url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ",
+      "source_titre": "Présidentielle 2027 : Édouard Philippe mise sur le travail et la réduction des dépenses publiques (Euronews)",
+      "date": "2026-10-09"
+     },
+     {
+      "texte": "Propose de supprimer le Conseil économique, social et environnemental (Cese).",
+      "source_url": "https://acteurspublics.fr/articles/fonction-publique-edouard-philippe-veut-faire-du-statut-une-exception-plutot-que-la-regle/",
+      "source_titre": "Fonction publique : Édouard Philippe veut faire du statut une exception plutôt que la règle (Acteurs publics)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Veut recruter en droit privé les nouveaux agents de l'État hors fonctions essentielles.",
+      "source_url": "https://acteurspublics.fr/articles/fonction-publique-edouard-philippe-veut-faire-du-statut-une-exception-plutot-que-la-regle/",
+      "source_titre": "Fonction publique : Édouard Philippe veut faire du statut une exception plutôt que la règle (Acteurs publics)",
+      "date": "2026-11-18"
+     },
+     {
+      "texte": "Propose de privatiser France Travail.",
+      "source_url": "https://acteurspublics.fr/articles/fonction-publique-edouard-philippe-veut-faire-du-statut-une-exception-plutot-que-la-regle/",
+      "source_titre": "Fonction publique : Édouard Philippe veut faire du statut une exception plutôt que la règle (Acteurs publics)",
+      "date": "2026-11-18"
+     }
+    ]
+   },
+   "note": "Le « volume 1 » de son programme (142 mesures) a été présenté le 18 novembre 2026 ; un second volume est annoncé.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Retailleau": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Estime pouvoir économiser 300 000 postes dans la fonction publique grâce à l'intelligence artificielle.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose une autorité indépendante pouvant bloquer les nouvelles normes françaises jugées excessives.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Propose une dérogation expérimentale de trois ans au RGPD et à l'AI Act pour des projets stratégiques.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Veut des enveloppes agricoles nationales garanties sur sept ans dans le budget européen.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [],
+    "Retraites et protection sociale": [],
+    "Santé": [
+     {
+      "texte": "Veut que l'hôpital soit dirigé par un médecin assisté d'un administrateur.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut permettre aux médecins retraités de reprendre une activité plus facilement.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose de confier la prévention aux mutuelles plutôt qu'à l'Assurance maladie.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Propose un examen d'entrée en 6e.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « refonder l'école » autour de quatre axes principaux (Public Sénat)",
+      "date": "2026-08-31"
+     },
+     {
+      "texte": "Propose de créer 1 000 établissements publics « libres », sur la base du volontariat.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « refonder l'école » autour de quatre axes principaux (Public Sénat)",
+      "date": "2026-08-31"
+     },
+     {
+      "texte": "Propose d'augmenter de 135 euros par mois le salaire des enseignants en début de carrière.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut instaurer un préapprentissage dès 14 ans.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Veut supprimer plusieurs agences, dont l'Ademe, et confier leurs missions aux régions.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose de geler pendant dix ans les nouvelles normes de construction des logements.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Veut que les agriculteurs français puissent utiliser les mêmes pesticides que leurs voisins européens.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Propose de construire 40 000 places de prison supplémentaires.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose un référendum sur la politique pénale.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose de supprimer le juge de l'application des peines.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut développer les courtes peines de prison, de deux semaines à un mois.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'IA (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Veut instaurer des plafonds migratoires.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle (Public Sénat)",
+      "date": "2026-09-03"
+     },
+     {
+      "texte": "Veut porter les moyens contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Veut diviser par deux le nombre d'étudiants étrangers admis.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Veut appliquer immédiatement et intégralement le règlement européen sur les retours.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Propose un « bouclier constitutionnel » permettant au droit français de primer sur le droit européen dans certains cas.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle (Public Sénat)",
+      "date": "2026-09-03"
+     },
+     {
+      "texte": "Veut maintenir l'aide française à l'Ukraine à son niveau actuel.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Veut imposer davantage de clauses de réciprocité dans les accords commerciaux européens.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     },
+     {
+      "texte": "Veut interdire par une loi organique la surtransposition des directives européennes.",
+      "source_url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "source_titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau (Toute l'Europe)",
+      "date": "2026-12-04"
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Fait d'une révision constitutionnelle, avec une « Charte de l'ordre républicain », sa première grande réforme.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle (Public Sénat)",
+      "date": "2026-09-03"
+     },
+     {
+      "texte": "Veut étendre le référendum à l'ensemble du domaine de la loi.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle (Public Sénat)",
+      "date": "2026-09-03"
+     },
+     {
+      "texte": "Propose d'abaisser à environ 2,5 millions le nombre de signatures du référendum d'initiative partagée.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle (Public Sénat)",
+      "date": "2026-09-03"
+     },
+     {
+      "texte": "Propose de pouvoir répondre à une censure du Conseil constitutionnel par référendum ou par le Congrès.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+      "source_titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle (Public Sénat)",
+      "date": "2026-09-03"
+     }
+    ]
+   },
+   "note": "",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Roussel": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Défend la réindustrialisation de la France.",
+      "source_url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+      "source_titre": "Fabien Roussel officiellement candidat du PCF à l'élection présidentielle de 2027 (LCP)",
+      "date": "2026-09-06"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Fait de la lutte contre la fraude et l'évasion fiscale un axe de sa campagne.",
+      "source_url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+      "source_titre": "Fabien Roussel officiellement candidat du PCF à l'élection présidentielle de 2027 (LCP)",
+      "date": "2026-09-06"
+     }
+    ],
+    "Retraites et protection sociale": [],
+    "Santé": [],
+    "Éducation et jeunesse": [],
+    "Écologie et énergie": [
+     {
+      "texte": "Met en avant un plan climat fixant une trajectoire carbone.",
+      "source_url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+      "source_titre": "Fabien Roussel officiellement candidat du PCF à l'élection présidentielle de 2027 (LCP)",
+      "date": "2026-09-06"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Veut que les fraudeurs fiscaux soient sanctionnés par la prison, la déchéance des droits civiques ou des travaux d'intérêt général.",
+      "source_url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+      "source_titre": "Fabien Roussel officiellement candidat du PCF à l'élection présidentielle de 2027 (LCP)",
+      "date": "2026-09-06"
+     }
+    ],
+    "Immigration": [],
+    "Europe et international": [],
+    "Institutions et démocratie": []
+   },
+   "note": "Les articles lisibles détaillent peu son programme : la fiche sera complétée quand des mesures précises seront publiées.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Tondelier": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Propose de créer 250 000 à 300 000 postes de fonctionnaires sur le quinquennat.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut transformer le secteur de la pêche, « avec les professionnels », pour le rendre plus durable.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-devoilent-leurs-propositions-pour-proteger-les-littoraux_8192429.html",
+      "source_titre": "Présidentielle 2027 : Les Ecologistes dévoilent leurs propositions pour protéger les littoraux (franceinfo)",
+      "date": "2026-09-14"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose une contribution supplémentaire de 10 % sur les héritages de plus de 4 millions d'euros, et 10 % de plus au-delà de 13 millions.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose de taxer à 3 % les recettes publicitaires des plateformes pour financer l'audiovisuel public.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Retraites et protection sociale": [],
+    "Santé": [
+     {
+      "texte": "Promet l'ouverture de 2 000 centres de santé d'ici 2030.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut conditionner l'installation des médecins en zone surdotée au départ à la retraite d'un confrère.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose un service public du post-partum.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose de créer environ 80 000 postes à l'hôpital sur le quinquennat.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Veut relancer les « classes de mer ».",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-devoilent-leurs-propositions-pour-proteger-les-littoraux_8192429.html",
+      "source_titre": "Présidentielle 2027 : Les Ecologistes dévoilent leurs propositions pour protéger les littoraux (franceinfo)",
+      "date": "2026-09-14"
+     },
+     {
+      "texte": "Veut consacrer 1 % du budget de l'État à la culture.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Propose une location sociale d'un million de voitures électriques sur cinq ans.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Propose un fonds « érosion côtière » pour aider les collectivités à acquérir les terrains menacés.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-devoilent-leurs-propositions-pour-proteger-les-littoraux_8192429.html",
+      "source_titre": "Présidentielle 2027 : Les Ecologistes dévoilent leurs propositions pour protéger les littoraux (franceinfo)",
+      "date": "2026-09-14"
+     },
+     {
+      "texte": "Veut limiter les autorisations de location touristique de courte durée.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-devoilent-leurs-propositions-pour-proteger-les-littoraux_8192429.html",
+      "source_titre": "Présidentielle 2027 : Les Ecologistes dévoilent leurs propositions pour protéger les littoraux (franceinfo)",
+      "date": "2026-09-14"
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Propose de recruter 9 000 magistrats, 10 000 greffiers et 7 000 assistants de justice.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut que le taux d'occupation des prisons ne dépasse pas 100 %.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ],
+    "Immigration": [],
+    "Europe et international": [],
+    "Institutions et démocratie": [
+     {
+      "texte": "Veut inscrire dans la Constitution le droit à une information fiable, transparente et vérifiée.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut qu'un milliardaire ne puisse pas posséder plus de deux titres de presse.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     },
+     {
+      "texte": "Veut que chaque Français ait un guichet de service public à moins de 15 minutes de chez lui.",
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+      "source_titre": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 (franceinfo)",
+      "date": "2026-11-12"
+     }
+    ]
+   },
+   "note": "Les adhérents des Écologistes votent du 10 au 13 décembre 2026 sur un accord de coalition avec LFI. S'il est approuvé, elle retirera sa candidature et soutiendra Jean-Luc Mélenchon.",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Villepin": {
+   "statut": "inconnu",
+   "statut_source_url": "",
+   "programme_officiel_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Propose une trajectoire réaliste pour ramener le déficit sous 3 %.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose un « Fonds France », fonds national de souveraineté et de solidarité réunissant les actifs de l'État.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut redistribuer une part de la valeur des actionnaires vers les salariés.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Propose de rétablir l'impôt sur la fortune, avec un barème proche de celui de 2016.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose de passer de plus de 400 taxes à seulement neuf impôts.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut supprimer l'ensemble des privilèges fiscaux.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Retraites et protection sociale": [
+     {
+      "texte": "Propose un système de retraite clarifié à trois étages obligatoires.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose de construire 100 000 places d'Ehpad et de logements intermédiaires.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose de créer une allocation spécifique d'autonomie.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Santé": [
+     {
+      "texte": "Propose de plafonner le reste à charge annuel des assurés selon leurs revenus.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut placer la prévention au cœur du système de santé.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut débureaucratiser l'hôpital et redonner du pouvoir aux équipes soignantes.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut garantir à chacun un accès rapide à un professionnel de santé.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Éducation et jeunesse": [
+     {
+      "texte": "Propose de revaloriser les métiers pédagogiques d'au moins 10 %.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut garantir un emploi ou une formation à tous les jeunes.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose un accès à l'autonomie pour les jeunes de 18 à 25 ans.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Écologie et énergie": [
+     {
+      "texte": "Propose de fixer un prix du carbone en France et, autant que possible, dans le monde.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut inscrire l'objectif de neutralité carbone.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Vise une électricité abondante, bon marché, souveraine et décarbonée.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Sécurité et justice": [
+     {
+      "texte": "Propose une agence de renseignement contre le narcotrafic, sur le modèle de la DEA américaine.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut qu'il n'y ait plus de peine sans exécution.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut accélérer le recrutement de magistrats pour décupler les capacités des tribunaux.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut concentrer la politique pénale sur les violences sexuelles, le narcotrafic, la délinquance des mineurs et la corruption.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Propose une diplomatie migratoire visant à augmenter fortement les réadmissions.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose un enregistrement biométrique obligatoire des étrangers présents sans titre de séjour.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose un Secrétariat général à l'intégration et à l'accueil républicain auprès du Premier ministre.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Europe et international": [
+     {
+      "texte": "Propose un Pacte de souveraineté européen.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut réformer l'OTAN.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Défend un « Buy European Act » pour orienter la commande publique.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ],
+    "Institutions et démocratie": [
+     {
+      "texte": "Propose un référendum d'initiative citoyenne.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Propose d'organiser régulièrement des référendums.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     },
+     {
+      "texte": "Veut rétablir l'ENA.",
+      "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "source_titre": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (La France humaniste)",
+      "date": ""
+     }
+    ]
+   },
+   "note": "Propositions tirées de son programme officiel « Réussir à nouveau » (258 propositions).",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  },
+  "Zemmour": {
+   "statut": "candidat déclaré",
+   "statut_source_url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+   "programme_officiel_url": "",
+   "themes": {
+    "Économie et emploi": [
+     {
+      "texte": "Veut supprimer 800 000 postes dans la fonction publique.",
+      "source_url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+      "source_titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 (franceinfo)",
+      "date": ""
+     },
+     {
+      "texte": "Propose de remplacer la main-d'œuvre immigrée par l'automatisation (« des robots à la place des immigrés »).",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027",
+      "source_titre": "Éric Zemmour officialise sa candidature à la présidentielle 2027 (Public Sénat)",
+      "date": "2026-09-18"
+     }
+    ],
+    "Pouvoir d'achat et fiscalité": [
+     {
+      "texte": "Défend de fortes baisses d'impôts et de dépenses publiques.",
+      "source_url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+      "source_titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 (franceinfo)",
+      "date": ""
+     }
+    ],
+    "Retraites et protection sociale": [],
+    "Santé": [],
+    "Éducation et jeunesse": [],
+    "Écologie et énergie": [],
+    "Sécurité et justice": [
+     {
+      "texte": "Défend l'instauration de peines planchers.",
+      "source_url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+      "source_titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 (franceinfo)",
+      "date": ""
+     },
+     {
+      "texte": "Veut expulser les détenus étrangers.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027",
+      "source_titre": "Éric Zemmour officialise sa candidature à la présidentielle 2027 (Public Sénat)",
+      "date": "2026-09-18"
+     }
+    ],
+    "Immigration": [
+     {
+      "texte": "Veut supprimer le droit du sol et le regroupement familial.",
+      "source_url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+      "source_titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 (franceinfo)",
+      "date": ""
+     },
+     {
+      "texte": "Propose d'expulser un étranger, même en situation régulière, après un an de chômage.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027",
+      "source_titre": "Éric Zemmour officialise sa candidature à la présidentielle 2027 (Public Sénat)",
+      "date": "2026-09-18"
+     },
+     {
+      "texte": "Prône la « remigration », c'est-à-dire le renvoi d'étrangers déjà présents sur le territoire.",
+      "source_url": "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027",
+      "source_titre": "Éric Zemmour officialise sa candidature à la présidentielle 2027 (Public Sénat)",
+      "date": "2026-09-18"
+     },
+     {
+      "texte": "Veut mettre fin aux aides sociales non contributives pour les étrangers extra-européens.",
+      "source_url": "https://www.franceinfo.fr/politique/eric-zemmour/",
+      "source_titre": "Eric Zemmour - Candidat à l'élection présidentielle 2027 (franceinfo)",
+      "date": ""
+     }
+    ],
+    "Europe et international": [],
+    "Institutions et démocratie": []
+   },
+   "note": "",
+   "mis_a_jour": "2026-12-12",
+   "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
+  }
+ }
+}
