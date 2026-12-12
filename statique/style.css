@@ -107,3 +107,20 @@ footer { text-align: center; color: var(--doux); font-size: .8rem; padding: 2rem
 @media (max-width: 600px) {
   .barre { grid-template-columns: 6.5rem 1fr 3rem; gap: .5rem; }
 }
+
+/* Programmes */
+h3 { font-size: 1rem; margin: 1rem 0 .3rem; }
+.propositions { margin: 0 0 .5rem; padding-left: 1.2rem; }
+.propositions li { margin: .3rem 0; }
+.source { font-size: .75rem; color: var(--doux); white-space: nowrap; margin-left: .25rem; }
+.source::before { content: "↗ "; }
+.statut { margin-top: 0; }
+.avertissement-ia { border-left: 3px solid #e0a400; padding-left: .7rem; margin-top: 1rem; }
+details.theme summary { cursor: pointer; list-style: none; }
+details.theme summary::-webkit-details-marker { display: none; }
+details.theme summary h2 { display: inline; }
+details.theme summary::after { content: " ▾"; color: var(--doux); }
+details.theme[open] summary::after { content: " ▴"; }
+.ligne-programme { border-left: 4px solid var(--couleur); padding: .1rem 0 .1rem .9rem; margin: 1rem 0; }
+.ligne-programme h3 { margin-top: 0; }
+.ligne-programme h3 a { color: var(--texte); text-decoration: none; }

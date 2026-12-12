@@ -182,6 +182,7 @@ def page(titre, contenu, meta, profondeur=0):
     <a href="{racine}index.html">Accueil</a>
     <a href="{racine}candidats.html">Candidats</a>
     <a href="{racine}sondages.html">Sondages</a>
+    <a href="{racine}programmes.html">Programmes</a>
     <a href="{racine}methodologie.html">Méthode</a>
   </nav>
 </header>
@@ -312,7 +313,86 @@ constitutionnel après la validation des parrainages.</p>
     return page("Candidats", contenu, meta)
 
 
-def page_candidat(c, sondages, candidats, meta):
+def domaine(url: str) -> str:
+    return re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
+
+
+def liste_propositions(propositions):
+    items = []
+    for p in propositions:
+        date_txt = f", {escape(p['date'])}" if p.get("date") else ""
+        items.append(f'<li>{escape(p["texte"])} <a class="source" href="{escape(p["source_url"])}" '
+                     f'title="{escape(p.get("source_titre", ""))}">{escape(domaine(p["source_url"]))}{date_txt}</a></li>')
+    return f'<ul class="propositions">{"".join(items)}</ul>'
+
+
+AVERTISSEMENT_IA = ("Résumé rédigé par une IA (Claude) à partir des pages citées, qui sont toutes vérifiées "
+                    "comme réellement consultées. Une IA peut se tromper : vérifiez toujours la source.")
+
+
+def section_programme(fiche):
+    if not fiche:
+        return """<section class="carte">
+  <h2>Programme</h2>
+  <p class="note">Le résumé des propositions de cette personnalité n'est pas encore disponible.</p>
+</section>"""
+    blocs, vides = [], []
+    for theme, props in fiche["themes"].items():
+        if props:
+            blocs.append(f"<h3>{escape(theme)}</h3>{liste_propositions(props)}")
+        else:
+            vides.append(theme)
+    officiel = (f'<p><a href="{escape(fiche["programme_officiel_url"])}">Programme officiel →</a></p>'
+                if fiche.get("programme_officiel_url") else "")
+    statut = ""
+    if fiche.get("statut", "inconnu") != "inconnu":
+        statut = (f'<p class="statut">Statut : <strong>{escape(fiche["statut"])}</strong> '
+                  f'(<a href="{escape(fiche["statut_source_url"])}">source</a>)</p>')
+    sans = (f'<p class="note">Aucune proposition sourcée trouvée pour : {escape(", ".join(vides))}.</p>'
+            if vides else "")
+    return f"""<section class="carte">
+  <h2>Propositions par thème</h2>
+  {statut}{officiel}
+  {"".join(blocs) or '<p>Aucune proposition sourcée trouvée pour le moment.</p>'}
+  {sans}
+  <p class="note avertissement-ia">{AVERTISSEMENT_IA} Mis à jour le {date_fr(fiche["mis_a_jour"])}.</p>
+</section>"""
+
+
+def page_programmes(candidats, programmes, meta):
+    tries = sorted(candidats, key=lambda c: c["nom"])  # ordre alphabétique : neutralité
+    disponibles = [c for c in tries if c["nom"] in programmes]
+    if not disponibles:
+        contenu = """<h1>Programmes</h1>
+<section class="carte"><p>Les résumés des programmes ne sont pas encore disponibles.</p></section>"""
+        return page("Programmes", contenu, meta)
+    themes = list(programmes[disponibles[0]["nom"]]["themes"])
+    sections = []
+    for i, theme in enumerate(themes):
+        lignes = []
+        for c in disponibles:
+            props = programmes[c["nom"]]["themes"].get(theme, [])
+            corps = liste_propositions(props) if props else '<p class="note">Aucune proposition sourcée trouvée.</p>'
+            lignes.append(f'<div class="ligne-programme" style="--couleur:{couleur(c["parti"])}">'
+                          f'<h3><a href="candidats/{slug(c["nom"])}.html">{escape(c.get("titre_wiki") or c["nom"])}</a></h3>'
+                          f'{corps}</div>')
+        sections.append(f'<details class="carte theme"{" open" if i == 0 else ""}>'
+                        f'<summary><h2>{escape(theme)}</h2></summary>{"".join(lignes)}</details>')
+    manquants = [c.get("titre_wiki") or c["nom"] for c in tries if c["nom"] not in programmes]
+    note_manquants = (f'<p class="note">Résumés pas encore disponibles : {escape(", ".join(manquants))}.</p>'
+                      if manquants else "")
+    contenu = f"""
+<h1>Programmes par thème</h1>
+<p class="note">Les propositions de chaque personnalité, thème par thème, par ordre alphabétique.
+Cliquez sur un thème pour l'ouvrir.</p>
+{note_manquants}
+{"".join(sections)}
+<p class="note avertissement-ia">{AVERTISSEMENT_IA}</p>
+"""
+    return page("Programmes", contenu, meta)
+
+
+def page_candidat(c, sondages, candidats, meta, fiche=None):
     fin = jour(sondages[0]["date"])
     nom_complet = c.get("titre_wiki") or c["nom"]
     nom_parti = PARTIS.get(c["parti"], (c["parti"],))[0]
@@ -341,10 +421,7 @@ def page_candidat(c, sondages, candidats, meta):
   {graphique(sondages, candidats, noms=[c["nom"]], largeur=700, hauteur=280)}
 </section>
 
-<section class="carte">
-  <h2>Programme</h2>
-  <p class="note">Bientôt : résumé du programme par thème, avec un lien vers chaque source officielle.</p>
-</section>
+{section_programme(fiche)}
 """
     return page(nom_complet, contenu, meta, profondeur=1)
 
@@ -359,6 +436,16 @@ def page_methodologie(meta):
   qui recense les sondages publiés par les instituts (Ifop, Elabe, Harris Interactive, OpinionWay,
   Odoxa, Toluna…). Les présentations des candidats viennent aussi de Wikipédia.</p>
   <p>Aucun chiffre n'est produit par une intelligence artificielle.</p>
+</section>
+<section class="carte">
+  <h2>Comment les programmes sont-ils résumés ?</h2>
+  <p>Une IA (Claude, d'Anthropic) cherche sur le web les propositions de chaque personnalité : programme
+  officiel, site de campagne, entretiens, discours. Elle les classe par thème en phrases courtes et neutres,
+  avec la page d'où vient chaque proposition.</p>
+  <p>Un contrôle automatique supprime ensuite toute proposition dont la source ne fait pas partie des pages
+  que l'IA a réellement consultées. Chaque fiche est refaite environ une fois par semaine. Les mêmes
+  consignes s'appliquent à tous les candidats.</p>
+  <p>Une IA peut malgré tout mal résumer une page : en cas de doute, la source fait foi.</p>
 </section>
 <section class="carte">
   <h2>Comment la moyenne est-elle calculée ?</h2>
@@ -381,6 +468,8 @@ def main():
     sd = json.loads((DATA / "sondages.json").read_text("utf-8"))
     cd = json.loads((DATA / "candidats.json").read_text("utf-8"))
     sondages, candidats, meta = sd["sondages"], cd["candidats"], sd["meta"]
+    fichier_prog = DATA / "programmes.json"
+    programmes = json.loads(fichier_prog.read_text("utf-8"))["candidats"] if fichier_prog.exists() else {}
 
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -391,9 +480,10 @@ def main():
     (SITE / "sondages.html").write_text(page_sondages(sondages, candidats, meta), "utf-8")
     (SITE / "candidats.html").write_text(page_candidats(sondages, candidats, meta), "utf-8")
     (SITE / "methodologie.html").write_text(page_methodologie(meta), "utf-8")
+    (SITE / "programmes.html").write_text(page_programmes(candidats, programmes, meta), "utf-8")
     for c in candidats:
         (SITE / "candidats" / f"{slug(c['nom'])}.html").write_text(
-            page_candidat(c, sondages, candidats, meta), "utf-8")
+            page_candidat(c, sondages, candidats, meta, programmes.get(c["nom"])), "utf-8")
     print(f"Site généré dans {SITE} ({len(candidats)} fiches candidats).")
 
 
