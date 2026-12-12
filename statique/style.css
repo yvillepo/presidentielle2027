@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --fond: #f5f6f8;
   --carte: #ffffff;
   --texte: #1c1f26;
@@ -125,3 +126,18 @@ details.theme[open] summary::after { content: " ▴"; }
 .ligne-programme h3 { margin-top: 0; }
 .ligne-programme h3 a { color: var(--texte); text-decoration: none; }
 .note-statut { background: var(--fond); border-left: 3px solid var(--accent); padding: .5rem .8rem; font-size: .9rem; }
+
+/* Bandeau du scrutin */
+.bandeau { background: #1f4fd1; color: #fff; text-align: center; padding: .45rem 1rem; font-size: .9rem; }
+.bandeau a { color: #fff; }
+.bandeau.reserve { background: #b3261e; }
+
+/* Graphiques : défilement horizontal sur petit écran pour garder un texte lisible */
+/* direction rtl : sur mobile, le défilement s'ouvre sur les sondages les plus récents (à droite) */
+.graphe-defilant { overflow-x: auto; -webkit-overflow-scrolling: touch; direction: rtl; }
+.graphe-defilant .graphe { direction: ltr; }
+@media (max-width: 640px) {
+  .graphe-defilant .graphe { min-width: 620px; }
+  header { padding-top: .6rem; padding-bottom: .6rem; gap: .4rem; }
+  nav { gap: .75rem; font-size: .88rem; }
+}

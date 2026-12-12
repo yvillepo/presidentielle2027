@@ -18,6 +18,8 @@ from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 
+from calendrier import periode_de_reserve
+
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 
@@ -299,6 +301,11 @@ def fiche_wikipedia(titre: str):
 
 def main():
     DATA.mkdir(exist_ok=True)
+    tour = periode_de_reserve()
+    if tour:
+        # Loi du 19 juillet 1977 : aucun nouveau sondage la veille et le jour du scrutin.
+        print(f"Période de réserve ({tour}) : aucun nouveau sondage récupéré, données inchangées.")
+        return
     print("Téléchargement de la page des sondages…")
     sondages, candidats = extraire_sondages(html_page(PAGE_SONDAGES))
     if not sondages:

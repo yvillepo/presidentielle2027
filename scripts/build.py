@@ -8,6 +8,8 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+from calendrier import SOURCE_DATES, periode_de_reserve, prochain_tour
+
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 SITE = RACINE / "site"
@@ -36,6 +38,9 @@ PARTIS = {
     "REC": ("Reconquête", "#404040"),
 }
 COULEUR_DEFAUT = "#888888"
+URL_SITE = "https://yvillepo.github.io/presidentielle2027/"
+DESCRIPTION = ("Candidats, moyenne des sondages et programmes sourcés pour l'élection présidentielle "
+               "française de 2027, mis à jour chaque jour.")
 
 MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
            "août", "septembre", "octobre", "novembre", "décembre"]
@@ -61,6 +66,39 @@ def couleur(parti: str) -> str:
     return PARTIS.get(parti, ("", COULEUR_DEFAUT))[1]
 
 
+FOND_SOMBRE = "#1b1e26"  # fond des cartes en mode sombre (voir style.css)
+
+
+def contraste(c1: str, c2: str) -> float:
+    """Rapport de contraste WCAG entre deux couleurs #rrggbb."""
+    def lum(h):
+        def canal(x):
+            x /= 255
+            return x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4
+        r, g, b = (canal(int(h[i:i + 2], 16)) for i in (1, 3, 5))
+        return 0.2126 * r + 0.7152 * g + 0.0722 * b
+    l1, l2 = sorted((lum(c1), lum(c2)), reverse=True)
+    return (l1 + 0.05) / (l2 + 0.05)
+
+
+def eclaircir(hexa: str, cible: float = 4.5) -> str:
+    """Éclaircit juste assez une couleur pour qu'elle reste lisible sur le fond sombre."""
+    r, g, b = (int(hexa[i:i + 2], 16) for i in (1, 3, 5))
+    t = 0.0
+    c = hexa
+    while contraste(c, FOND_SOMBRE) < cible and t < 1:
+        t += 0.05
+        c = "#" + "".join(f"{round(x + (255 - x) * t):02x}" for x in (r, g, b))
+    return c
+
+
+def teinte(parti: str) -> str:
+    """Valeur CSS qui s'adapte au thème clair / sombre."""
+    c = couleur(parti)
+    clair = eclaircir(c)
+    return c if clair == c else f"light-dark({c}, {clair})"
+
+
 # --------------------------------------------------------------------------
 # Calculs
 # --------------------------------------------------------------------------
@@ -83,11 +121,16 @@ def moyenne_au(sondages, nom: str, fin: int, fenetre: int = FENETRE_MOYENNE):
 def graphique(sondages, candidats, largeur=900, hauteur=420, noms=None):
     marge_g, marge_d, marge_h, marge_b = 40, 150, 15, 30
     fin = jour(sondages[0]["date"])
-    debut = fin - HISTORIQUE_GRAPHE
-    visibles = [s for s in sondages if jour(s["date"]) >= debut]
     if noms is None:
         noms = [c["nom"] for c in candidats
                 if (moyenne_au(sondages, c["nom"], fin) or 0) >= SEUIL_GRAPHE]
+    # l'axe commence au premier sondage où l'une des personnalités affichées est testée
+    limite = fin - HISTORIQUE_GRAPHE
+    premiers = [jour(s["date"]) for s in sondages
+                if jour(s["date"]) >= limite and any(n in s["hypotheses"][0] for n in noms)]
+    debut = min(premiers, default=limite)
+    debut = min(debut, fin - 30)  # au moins un mois affiché
+    visibles = [s for s in sondages if jour(s["date"]) >= debut]
     parti = {c["nom"]: c["parti"] for c in candidats}
 
     vmax = max([s["hypotheses"][0].get(n, 0) for s in visibles for n in noms] + [10])
@@ -110,16 +153,17 @@ def graphique(sondages, candidats, largeur=900, hauteur=420, noms=None):
     while d.toordinal() <= fin:
         if d.toordinal() >= debut:
             x = X(d.toordinal())
-            etiquette = MOIS_COURTS[d.month - 1] + (f" {d.year}" if d.month == 1 else "")
-            svg.append(f'<text x="{x:.1f}" y="{hauteur - 8}" class="axe" text-anchor="middle">{etiquette}</text>')
+            premier = not any("repere" in x for x in svg)
+            etiquette = MOIS_COURTS[d.month - 1] + (f" {d.year}" if d.month == 1 or premier else "")
+            svg.append(f'<text x="{x:.1f}" y="{hauteur - 8}" class="axe repere" text-anchor="middle">{etiquette}</text>')
         d = date(d.year + (d.month == 12), d.month % 12 + 1, 1)
 
     etiquettes = []
     for nom in noms:
-        c = couleur(parti.get(nom, ""))
+        c = teinte(parti.get(nom, ""))
         points = [(jour(s["date"]), s["hypotheses"][0][nom]) for s in visibles if nom in s["hypotheses"][0]]
         for j, v in points:
-            svg.append(f'<circle cx="{X(j):.1f}" cy="{Y(v):.1f}" r="2.5" fill="{c}" opacity=".3"/>')
+            svg.append(f'<circle cx="{X(j):.1f}" cy="{Y(v):.1f}" r="2.5" style="fill:{c}" opacity=".3"/>')
         jours = sorted({j for j, _ in points})
         ligne = []
         for j in jours:
@@ -127,7 +171,7 @@ def graphique(sondages, candidats, largeur=900, hauteur=420, noms=None):
             if m is not None:
                 ligne.append(f"{X(j):.1f},{Y(m):.1f}")
         if len(ligne) > 1:
-            svg.append(f'<polyline points="{" ".join(ligne)}" fill="none" stroke="{c}" stroke-width="2.5"/>')
+            svg.append(f'<polyline points="{" ".join(ligne)}" fill="none" style="stroke:{c}" stroke-width="2.5"/>')
         actuelle = moyenne_au(sondages, nom, fin)
         if actuelle is not None:
             etiquettes.append([Y(actuelle), nom, actuelle, c])
@@ -142,10 +186,10 @@ def graphique(sondages, candidats, largeur=900, hauteur=420, noms=None):
         for i in range(len(etiquettes) - 2, -1, -1):
             etiquettes[i][0] = min(etiquettes[i][0], etiquettes[i + 1][0] - 14)
     for y, nom, v, c in etiquettes:
-        svg.append(f'<text x="{largeur - marge_d + 8}" y="{y + 4:.1f}" class="etiquette" fill="{c}">'
+        svg.append(f'<text x="{largeur - marge_d + 8}" y="{y + 4:.1f}" class="etiquette" style="fill:{c}">'
                    f'{escape(nom)} {nombre_fr(v)}%</text>')
     svg.append("</svg>")
-    return "\n".join(svg)
+    return f'<div class="graphe-defilant">{"".join(svg)}</div>'
 
 
 def barres(scores, parti):
@@ -156,7 +200,7 @@ def barres(scores, parti):
         lignes.append(
             f'<div class="barre"><span class="nom"><a href="candidats/{slug(nom)}.html">{escape(nom)}</a></span>'
             f'<span class="piste"><span class="rempli" style="width:{v / vmax * 100:.1f}%;'
-            f'background:{couleur(parti.get(nom, ""))}"></span></span>'
+            f'background:{teinte(parti.get(nom, ""))}"></span></span>'
             f'<span class="valeur">{nombre_fr(v)}%</span></div>')
     return "\n".join(lignes)
 
@@ -165,17 +209,50 @@ def barres(scores, parti):
 # Gabarit commun
 # --------------------------------------------------------------------------
 
-def page(titre, contenu, meta, profondeur=0):
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
+           "%3Crect width='32' height='32' rx='6' fill='%23264fd6'/%3E%3Crect x='6' y='18' width='5' height='8' fill='white'/%3E"
+           "%3Crect x='13.5' y='10' width='5' height='16' fill='white'/%3E%3Crect x='21' y='14' width='5' height='12' fill='white'/%3E%3C/svg%3E")
+
+
+def bandeau_scrutin(aujourdhui=None):
+    """Bandeau en haut de page : période de réserve ou compte à rebours."""
+    aujourdhui = aujourdhui or date.today()
+    tour = periode_de_reserve(aujourdhui)
+    if tour:
+        return (f'<div class="bandeau reserve">Période de réserve du {tour} : la loi interdit la publication '
+                f'de nouveaux sondages la veille et le jour du vote. Les données ne sont plus mises à jour '
+                f'jusqu\'à la fermeture des bureaux de vote.</div>')
+    suivant = prochain_tour(aujourdhui)
+    if not suivant:
+        return ""
+    nom, d = suivant
+    jours = (d - aujourdhui).days
+    return (f'<div class="bandeau">{nom.capitalize()} le dimanche {d.day} {MOIS_FR[d.month - 1]} {d.year}, '
+            f'dans {jours} jours (<a href="{SOURCE_DATES}">date annoncée par le gouvernement</a>).</div>')
+
+
+def page(titre, contenu, meta, profondeur=0, chemin="", description=DESCRIPTION):
     racine = "../" * profondeur
+    titre_complet = f"{titre} · Présidentielle 2027"
     return f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(titre)} · Présidentielle 2027</title>
+<meta name="color-scheme" content="light dark">
+<title>{escape(titre_complet)}</title>
+<meta name="description" content="{escape(description)}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{escape(titre_complet)}">
+<meta property="og:description" content="{escape(description)}">
+<meta property="og:url" content="{URL_SITE}{chemin}">
+<link rel="canonical" href="{URL_SITE}{chemin}">
+<link rel="icon" href="{FAVICON}">
 <link rel="stylesheet" href="{racine}style.css">
 </head>
 <body>
+{bandeau_scrutin()}
 <header>
   <a class="logo" href="{racine}index.html">Présidentielle <strong>2027</strong></a>
   <nav>
@@ -204,7 +281,16 @@ def page(titre, contenu, meta, profondeur=0):
 # Pages
 # --------------------------------------------------------------------------
 
-def page_accueil(sondages, candidats, meta):
+def page_accueil(sondages, candidats, meta, programmes=None):
+    programmes = programmes or {}
+    themes = list(next(iter(programmes.values()))["themes"]) if programmes else []
+    n_props = sum(len(v) for f in programmes.values() for v in f["themes"].values())
+    bloc_programmes = f"""<section class="carte">
+  <h2>Programmes</h2>
+  <p>{n_props} propositions de {len(programmes)} personnalités, classées en {len(themes)} thèmes
+  ({", ".join(themes[:4]).lower()}…), chacune avec sa source.</p>
+  <p><a href="programmes.html">Comparer les programmes par thème →</a></p>
+</section>""" if programmes else ""
     fin = jour(sondages[0]["date"])
     parti = {c["nom"]: c["parti"] for c in candidats}
     moyennes = [(c["nom"], moyenne_au(sondages, c["nom"], fin)) for c in candidats]
@@ -227,10 +313,12 @@ def page_accueil(sondages, candidats, meta):
 </section>
 
 <section class="carte">
-  <h2>Évolution sur un an</h2>
+  <h2>Évolution des intentions de vote</h2>
   {graphique(sondages, candidats)}
   <p><a href="sondages.html">Voir tous les sondages →</a></p>
 </section>
+
+{bloc_programmes}
 
 <section class="carte">
   <h2>Dernier sondage publié</h2>
@@ -239,7 +327,7 @@ def page_accueil(sondages, candidats, meta):
   {barres(dernier_scores, parti)}
 </section>
 """
-    return page("Accueil", contenu, meta)
+    return page("Accueil", contenu, meta, chemin="")
 
 
 def page_sondages(sondages, candidats, meta):
@@ -286,7 +374,8 @@ def page_sondages(sondages, candidats, meta):
   <a href="https://www.commission-des-sondages.fr/">Commission des sondages</a>.</p>
 </section>
 """
-    return page("Sondages", contenu, meta)
+    return page("Sondages", contenu, meta, chemin="sondages.html",
+                description="Tous les sondages du premier tour de la présidentielle 2027 et leur moyenne sur 30 jours.")
 
 
 def page_candidats(sondages, candidats, meta):
@@ -297,7 +386,7 @@ def page_candidats(sondages, candidats, meta):
         m = moyenne_au(sondages, c["nom"], fin)
         photo = f'<img src="{escape(c["photo"])}" alt="" loading="lazy">' if c.get("photo") else '<div class="sans-photo"></div>'
         cartes.append(f"""
-<a class="candidat" href="candidats/{slug(c['nom'])}.html" style="--couleur:{couleur(c['parti'])}">
+<a class="candidat" href="candidats/{slug(c['nom'])}.html" style="--couleur:{teinte(c['parti'])}">
   {photo}
   <span class="nom">{escape(nom_complet)}</span>
   <span class="parti">{escape(PARTIS.get(c['parti'], (c['parti'],))[0])}</span>
@@ -310,7 +399,7 @@ Toutes ne sont pas officiellement candidates : la liste officielle sera publiée
 constitutionnel après la validation des parrainages.</p>
 <div class="grille-candidats">{"".join(cartes)}</div>
 """
-    return page("Candidats", contenu, meta)
+    return page("Candidats", contenu, meta, chemin="candidats.html")
 
 
 def domaine(url: str) -> str:
@@ -320,7 +409,7 @@ def domaine(url: str) -> str:
 def liste_propositions(propositions):
     items = []
     for p in propositions:
-        date_txt = f", {escape(p['date'])}" if p.get("date") else ""
+        date_txt = f", {date_fr(p['date'])}" if p.get("date") else ""
         items.append(f'<li>{escape(p["texte"])} <a class="source" href="{escape(p["source_url"])}" '
                      f'title="{escape(p.get("source_titre", ""))}">{escape(domaine(p["source_url"]))}{date_txt}</a></li>')
     return f'<ul class="propositions">{"".join(items)}</ul>'
@@ -376,7 +465,7 @@ def page_programmes(candidats, programmes, meta):
         for c in disponibles:
             props = programmes[c["nom"]]["themes"].get(theme, [])
             corps = liste_propositions(props) if props else '<p class="note">Aucune proposition sourcée trouvée.</p>'
-            lignes.append(f'<div class="ligne-programme" style="--couleur:{couleur(c["parti"])}">'
+            lignes.append(f'<div class="ligne-programme" style="--couleur:{teinte(c["parti"])}">'
                           f'<h3><a href="candidats/{slug(c["nom"])}.html">{escape(c.get("titre_wiki") or c["nom"])}</a></h3>'
                           f'{corps}</div>')
         sections.append(f'<details class="carte theme"{" open" if i == 0 else ""}>'
@@ -392,7 +481,8 @@ Cliquez sur un thème pour l'ouvrir.</p>
 {"".join(sections)}
 <p class="note avertissement-ia">{AVERTISSEMENT_IA}</p>
 """
-    return page("Programmes", contenu, meta)
+    return page("Programmes", contenu, meta, chemin="programmes.html",
+                description="Les propositions des personnalités candidates à la présidentielle 2027, thème par thème, avec leurs sources.")
 
 
 def page_candidat(c, sondages, candidats, meta, fiche=None):
@@ -403,7 +493,7 @@ def page_candidat(c, sondages, candidats, meta, fiche=None):
     photo = f'<img class="portrait" src="{escape(c["photo"])}" alt="{escape(nom_complet)}">' if c.get("photo") else ""
     source_wiki = f'<a href="{escape(c["url_wiki"])}">Wikipédia</a>' if c.get("url_wiki") else "Wikipédia"
     contenu = f"""
-<section class="fiche" style="--couleur:{couleur(c['parti'])}">
+<section class="fiche" style="--couleur:{teinte(c['parti'])}">
   {photo}
   <div>
     <h1>{escape(nom_complet)}</h1>
@@ -426,7 +516,8 @@ def page_candidat(c, sondages, candidats, meta, fiche=None):
 
 {section_programme(fiche)}
 """
-    return page(nom_complet, contenu, meta, profondeur=1)
+    return page(nom_complet, contenu, meta, profondeur=1, chemin=f"candidats/{slug(c['nom'])}.html",
+                description=f"{nom_complet} ({nom_parti}) : présentation, sondages et propositions pour la présidentielle 2027.")
 
 
 def page_methodologie(meta):
@@ -460,12 +551,19 @@ def page_methodologie(meta):
   ni par l'institut.</p>
 </section>
 <section class="carte">
+  <h2>Veille et jour du scrutin</h2>
+  <p>La loi interdit de publier ou de commenter un nouveau sondage électoral la veille et le jour de
+  chaque tour. Pendant ces deux jours, le site ne récupère plus aucun sondage et garde les données de
+  l'avant-veille. Le premier tour est prévu le 18 avril 2027 et le second le 2 mai 2027
+  (<a href="{SOURCE_DATES}">dates annoncées par le gouvernement</a>, en attente du décret de convocation).</p>
+</section>
+<section class="carte">
   <h2>Neutralité</h2>
   <p>Tous les candidats sont présentés de la même manière, dans l'ordre alphabétique sur la page des
   candidats. Le site n'exprime aucune préférence politique.</p>
 </section>
 """
-    return page("Méthode", contenu, meta)
+    return page("Méthode", contenu, meta, chemin="methodologie.html")
 
 
 def main():
@@ -480,7 +578,7 @@ def main():
     (SITE / "candidats").mkdir(parents=True)
     shutil.copy(STATIQUE / "style.css", SITE / "style.css")
 
-    (SITE / "index.html").write_text(page_accueil(sondages, candidats, meta), "utf-8")
+    (SITE / "index.html").write_text(page_accueil(sondages, candidats, meta, programmes), "utf-8")
     (SITE / "sondages.html").write_text(page_sondages(sondages, candidats, meta), "utf-8")
     (SITE / "candidats.html").write_text(page_candidats(sondages, candidats, meta), "utf-8")
     (SITE / "methodologie.html").write_text(page_methodologie(meta), "utf-8")
@@ -488,6 +586,19 @@ def main():
     for c in candidats:
         (SITE / "candidats" / f"{slug(c['nom'])}.html").write_text(
             page_candidat(c, sondages, candidats, meta, programmes.get(c["nom"])), "utf-8")
+    # 404 : chemins absolus, car la page peut être servie à n'importe quelle profondeur
+    page_404 = page("Page introuvable", """<section class="carte">
+  <h1>Page introuvable</h1>
+  <p>Cette page n'existe pas ou plus. <a href="/presidentielle2027/index.html">Retour à l'accueil</a></p>
+</section>""", meta).replace('href="style.css"', 'href="/presidentielle2027/style.css"').replace(
+        'href="index.html"', 'href="/presidentielle2027/index.html"')
+    page_404 = re.sub(r'href="(candidats|sondages|programmes|methodologie)\.html"', r'href="/presidentielle2027/\1.html"', page_404)
+    (SITE / "404.html").write_text(page_404, "utf-8")
+    chemins = ["", "candidats.html", "sondages.html", "programmes.html", "methodologie.html"]
+    chemins += [f"candidats/{slug(c['nom'])}.html" for c in candidats]
+    urls = "".join(f"<url><loc>{URL_SITE}{c}</loc><lastmod>{meta['mise_a_jour']}</lastmod></url>" for c in chemins)
+    (SITE / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', "utf-8")
     print(f"Site généré dans {SITE} ({len(candidats)} fiches candidats).")
 
 

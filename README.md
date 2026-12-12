@@ -19,6 +19,7 @@ open site/index.html       # (Windows : start site\index.html)
 |---|---|
 | `scripts/fetch.py` | Lit les tableaux de la page Wikipédia des sondages et les résumés des candidats |
 | `scripts/programmes.py` | Résume les propositions de chaque candidat par thème avec Claude (recherche web, sources vérifiées) |
+| `scripts/calendrier.py` | Dates des deux tours et période de réserve (pas de nouveau sondage la veille et le jour du vote) |
 | `scripts/build.py` | Calcule les moyennes, dessine les graphiques (SVG) et écrit les pages HTML |
 | `statique/style.css` | Style du site (thème clair et sombre automatique) |
 | `data/` | Données téléchargées (JSON) |
@@ -43,6 +44,7 @@ Sur GitHub, ajoutez la clé dans **Settings → Secrets and variables → Action
 
 - **Aucun chiffre n'est produit par une IA.** Les sondages viennent de données sourcées ; l'IA ne fait que résumer des textes.
 - **Neutralité** : même présentation pour chaque candidat, ordre alphabétique sur la page des candidats.
+- **Période de réserve** : la veille et le jour de chaque tour (17-18 avril et 1er-2 mai 2027), aucun nouveau sondage n'est récupéré, comme l'exige la loi.
 - **Sources citées** : Wikipédia (CC BY-SA 4.0), avec un renvoi vers la Commission des sondages.
 
 ## Prochaines étapes
