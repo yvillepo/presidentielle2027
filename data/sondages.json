@@ -1,0 +1,5749 @@
+{
+ "meta": {
+  "mise_a_jour": "2026-12-12",
+  "source": "Liste de sondages sur l'élection présidentielle française de 2027"
+ },
+ "sondages": [
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Les Échos et Radio Classique",
+   "date_texte": "8-9 décembre 2026",
+   "date": "2026-12-09",
+   "echantillon": 945,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 12.0,
+     "Attal": 2.0,
+     "Philippe": 7.0,
+     "Villepin": 1.0,
+     "Retailleau": 3.0,
+     "Lisnard": 16.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 12.0,
+     "Philippe": 9.0,
+     "Villepin": 2.0,
+     "Retailleau": 3.0,
+     "Lisnard": 16.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Glucksmann": 12.0,
+     "Philippe": 8.0,
+     "Villepin": 2.0,
+     "Lisnard": 18.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI et Sud Radio",
+   "date_texte": "7-9 décembre 2026",
+   "date": "2026-12-09",
+   "echantillon": 1884,
+   "hypotheses": [
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 1.5,
+     "Glucksmann": 10.0,
+     "Attal": 3.0,
+     "Philippe": 7.0,
+     "Villepin": 1.5,
+     "Retailleau": 2.0,
+     "Lisnard": 17.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.5,
+     "Roussel": 2.0,
+     "Glucksmann": 11.0,
+     "Attal": 3.0,
+     "Philippe": 7.0,
+     "Villepin": 2.0,
+     "Retailleau": 2.0,
+     "Lisnard": 18.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 32.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.5,
+     "Roussel": 2.0,
+     "Glucksmann": 12.0,
+     "Philippe": 9.0,
+     "Villepin": 3.0,
+     "Lisnard": 19.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 32.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 20.0,
+     "Roussel": 3.5,
+     "Glucksmann": 15.5,
+     "Philippe": 17.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 21.0,
+     "Roussel": 3.0,
+     "Glucksmann": 15.0,
+     "Lisnard": 23.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Odoxa",
+   "commanditaire": "la presse régionale, Public Sénat et Le Nouvel Obs",
+   "date_texte": "2-3 décembre 2026",
+   "date": "2026-12-03",
+   "echantillon": 1032,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.5,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.5,
+     "Philippe": 9.0,
+     "Lisnard": 17.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 30.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 21.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.5,
+     "Glucksmann": 13.0,
+     "Philippe": 15.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 21.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.5,
+     "Glucksmann": 14.0,
+     "Lisnard": 20.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.5,
+     "Zemmour": 4.5
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6, RTL et L'Express",
+   "date_texte": "2-3 décembre 2026",
+   "date": "2026-12-03",
+   "echantillon": 2103,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 9.0,
+     "Attal": 5.0,
+     "Philippe": 6.0,
+     "Villepin": 2.0,
+     "Retailleau": 4.0,
+     "Lisnard": 16.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 31.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 1.0,
+     "Glucksmann": 10.0,
+     "Attal": 5.0,
+     "Philippe": 6.0,
+     "Villepin": 2.0,
+     "Retailleau": 4.0,
+     "Lisnard": 16.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 31.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 10.0,
+     "Philippe": 8.0,
+     "Villepin": 2.0,
+     "Retailleau": 3.0,
+     "Lisnard": 18.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Glucksmann": 10.0,
+     "Philippe": 8.0,
+     "Villepin": 2.0,
+     "Retailleau": 4.0,
+     "Lisnard": 17.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 11.0,
+     "Attal": 6.0,
+     "Villepin": 2.0,
+     "Retailleau": 5.0,
+     "Lisnard": 16.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Glucksmann": 11.0,
+     "Attal": 6.0,
+     "Villepin": 2.0,
+     "Retailleau": 4.0,
+     "Lisnard": 17.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 33.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ipsos",
+   "commanditaire": "Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
+   "date_texte": "26 novembre - 3 décembre 2026",
+   "date": "2026-12-03",
+   "echantillon": 12490,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 11.0,
+     "Attal": 3.0,
+     "Philippe": 7.5,
+     "Villepin": 2.5,
+     "Retailleau": 3.0,
+     "Lisnard": 13.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 29.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 12.0,
+     "Philippe": 9.5,
+     "Villepin": 3.0,
+     "Lisnard": 15.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 30.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Attal": 6.0,
+     "Villepin": 3.5,
+     "Lisnard": 17.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 30.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Philippe": 12.0,
+     "Villepin": 3.5,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 14.0,
+     "Attal": 7.5,
+     "Villepin": 4.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI, Le Figaro et Sud Radio",
+   "date_texte": "27-30 novembre 2026",
+   "date": "2026-11-30",
+   "echantillon": 1694,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 1.5,
+     "Tondelier": 2.0,
+     "Glucksmann": 8.0,
+     "Attal": 3.0,
+     "Philippe": 8.0,
+     "Villepin": 2.0,
+     "Retailleau": 3.0,
+     "Lisnard": 15.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.0,
+     "Zemmour": 2.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 8.0,
+     "Attal": 3.5,
+     "Philippe": 8.0,
+     "Villepin": 2.0,
+     "Retailleau": 3.0,
+     "Lisnard": 15.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 2.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 9.5,
+     "Philippe": 10.0,
+     "Villepin": 2.0,
+     "Lisnard": 16.5,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 36.0,
+     "Zemmour": 2.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 20.0,
+     "Roussel": 3.5,
+     "Glucksmann": 16.0,
+     "Attal": 13.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 39.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 20.0,
+     "Roussel": 3.0,
+     "Glucksmann": 13.0,
+     "Philippe": 19.0,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 36.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 21.0,
+     "Roussel": 3.5,
+     "Glucksmann": 17.0,
+     "Retailleau": 13.0,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 37.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 20.0,
+     "Roussel": 3.0,
+     "Glucksmann": 14.0,
+     "Lisnard": 22.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "RCF et La Vie",
+   "date_texte": "25-26 novembre 2026",
+   "date": "2026-11-26",
+   "echantillon": 912,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 10.0,
+     "Attal": 5.0,
+     "Philippe": 7.0,
+     "Villepin": 3.0,
+     "Retailleau": 4.0,
+     "Lisnard": 11.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 33.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "CNews",
+   "date_texte": "25-26 novembre 2026",
+   "date": "2026-11-26",
+   "echantillon": 912,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 10.0,
+     "Attal": 4.0,
+     "Philippe": 8.0,
+     "Villepin": 2.0,
+     "Retailleau": 4.0,
+     "Lisnard": 12.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster 17",
+   "commanditaire": "Politico",
+   "date_texte": "24-26 novembre 2026",
+   "date": "2026-11-26",
+   "echantillon": 1534,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 22.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 13.0,
+     "Philippe": 15.5,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 35.0,
+     "Zemmour": 5.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 22.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 15.0,
+     "Lisnard": 18.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 21.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 11.0,
+     "Philippe": 12.0,
+     "Lisnard": 14.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 21.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 10.0,
+     "Attal": 2.5,
+     "Philippe": 8.5,
+     "Villepin": 3.0,
+     "Retailleau": 5.5,
+     "Lisnard": 11.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 29.0,
+     "Zemmour": 2.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 9.0,
+     "Attal": 2.5,
+     "Philippe": 8.0,
+     "Villepin": 3.0,
+     "Retailleau": 5.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 28.5,
+     "Zemmour": 2.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6, RTL et L'Express",
+   "date_texte": "18-19 novembre 2026",
+   "date": "2026-11-19",
+   "echantillon": 2088,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 11.0,
+     "Attal": 4.0,
+     "Philippe": 9.0,
+     "Villepin": 1.0,
+     "Retailleau": 4.0,
+     "Lisnard": 11.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 11.0,
+     "Philippe": 10.0,
+     "Villepin": 2.0,
+     "Retailleau": 4.0,
+     "Lisnard": 11.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 31.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.0,
+     "Attal": 7.0,
+     "Villepin": 2.0,
+     "Retailleau": 5.0,
+     "Lisnard": 12.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 30.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "YouGov",
+   "commanditaire": "Le HuffPost",
+   "date_texte": "12-17 novembre 2026",
+   "date": "2026-11-17",
+   "echantillon": 952,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 9.0,
+     "Attal": 5.0,
+     "Philippe": 8.0,
+     "Retailleau": 6.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 6.0,
+     "Glucksmann": 10.0,
+     "Attal": 7.0,
+     "Retailleau": 8.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 10.0,
+     "Philippe": 9.0,
+     "Retailleau": 7.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 22.0,
+     "Roussel": 3.0,
+     "Glucksmann": 12.0,
+     "Philippe": 16.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 40.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 9.0,
+     "Attal": 4.0,
+     "Philippe": 7.0,
+     "Villepin": 2.0,
+     "Retailleau": 6.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "TF1-LCI, Le Figaro et Sud Radio",
+   "date_texte": "13-16 novembre 2026",
+   "date": "2026-11-16",
+   "echantillon": 1690,
+   "hypotheses": [
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 17.0,
+     "Roussel": 1.5,
+     "Tondelier": 2.0,
+     "Glucksmann": 8.0,
+     "Attal": 4.5,
+     "Philippe": 10.0,
+     "Villepin": 1.5,
+     "Retailleau": 4.0,
+     "Lisnard": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 32.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.0,
+     "Roussel": 1.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 10.0,
+     "Attal": 4.0,
+     "Philippe": 11.0,
+     "Retailleau": 4.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 19.5,
+     "Roussel": 2.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 10.0,
+     "Philippe": 12.0,
+     "Retailleau": 4.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 11.0,
+     "Attal": 9.0,
+     "Retailleau": 5.0,
+     "Lisnard": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 11.0,
+     "Philippe": 14.0,
+     "Lisnard": 12.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.5,
+     "Philippe": 15.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "12-13 novembre 2026",
+   "date": "2026-11-13",
+   "echantillon": 1500,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.5,
+     "Philippe": 15.0,
+     "Villepin": 2.5,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.5,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 14.0,
+     "Attal": 10.0,
+     "Villepin": 3.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 33.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 13.0,
+     "Attal": 5.5,
+     "Philippe": 12.0,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 1.5,
+     "Glucksmann": 14.0,
+     "Attal": 8.5,
+     "Retailleau": 6.0,
+     "Lisnard": 10.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.5,
+     "Roussel": 2.5,
+     "Glucksmann": 13.5,
+     "Philippe": 13.0,
+     "Retailleau": 4.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 32.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 1.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.5,
+     "Attal": 4.0,
+     "Philippe": 9.5,
+     "Retailleau": 4.0,
+     "Lisnard": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "CNews",
+   "date_texte": "10-12 novembre 2026",
+   "date": "2026-11-12",
+   "echantillon": 964,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Attal": 3.0,
+     "Philippe": 12.0,
+     "Retailleau": 4.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 1.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 4.0,
+     "Philippe": 12.0,
+     "Retailleau": 5.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 2.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Les Échos et Radio Classique",
+   "date_texte": "9-10 novembre 2026",
+   "date": "2026-11-10",
+   "echantillon": 982,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 1.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 4.0,
+     "Philippe": 11.0,
+     "Retailleau": 4.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 12.0,
+     "Philippe": 12.0,
+     "Retailleau": 4.0,
+     "Lisnard": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 1.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Attal": 10.0,
+     "Retailleau": 6.0,
+     "Lisnard": 12.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Politico",
+   "date_texte": "9-10 novembre 2026",
+   "date": "2026-11-10",
+   "echantillon": 1164,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.0,
+     "Roussel": 2.0,
+     "Tondelier": 1.5,
+     "Glucksmann": 11.0,
+     "Philippe": 13.5,
+     "Retailleau": 5.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 30.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.5,
+     "Roussel": 2.0,
+     "Tondelier": 1.5,
+     "Glucksmann": 11.5,
+     "Attal": 11.0,
+     "Retailleau": 6.0,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.5,
+     "Roussel": 2.5,
+     "Tondelier": 1.5,
+     "Glucksmann": 10.0,
+     "Retailleau": 5.5,
+     "Lisnard": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 30.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.0,
+     "Roussel": 1.5,
+     "Tondelier": 1.0,
+     "Glucksmann": 8.0,
+     "Attal": 2.0,
+     "Philippe": 8.0,
+     "Villepin": 1.0,
+     "Retailleau": 5.0,
+     "Lisnard": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 27.0,
+     "Zemmour": 2.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "3-5 novembre 2026",
+   "date": "2026-11-05",
+   "echantillon": 2101,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.0,
+     "Philippe": 12.0,
+     "Villepin": 2.0,
+     "Retailleau": 5.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 12.0,
+     "Attal": 9.0,
+     "Villepin": 2.0,
+     "Retailleau": 6.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.0,
+     "Attal": 6.0,
+     "Philippe": 11.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 12.0,
+     "Philippe": 14.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Attal": 10.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Sud Radio",
+   "date_texte": "4-5 novembre 2026",
+   "date": "2026-11-05",
+   "echantillon": 1834,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Philippe": 19.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 37.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 17.0,
+     "Retailleau": 14.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 38.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 18.0,
+     "Lisnard": 14.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 16.0,
+     "Attal": 13.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 38.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI",
+   "date_texte": "27-29 octobre 2026",
+   "date": "2026-10-29",
+   "echantillon": 1501,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Attal": 5.0,
+     "Philippe": 9.5,
+     "Retailleau": 4.0,
+     "Lisnard": 7.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Attal": 9.0,
+     "Retailleau": 5.0,
+     "Lisnard": 7.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.5,
+     "Roussel": 1.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 11.5,
+     "Philippe": 15.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Philippe": 15.0,
+     "Lisnard": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ipsos",
+   "commanditaire": "Le Parisien",
+   "date_texte": "21-22 octobre 2026",
+   "date": "2026-10-22",
+   "echantillon": 1500,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 13.0,
+     "Attal": 4.0,
+     "Philippe": 13.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 33.5,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 14.0,
+     "Philippe": 15.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.5,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 15.5,
+     "Attal": 9.5,
+     "Retailleau": 11.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.5,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 13.0,
+     "Philippe": 14.0,
+     "Retailleau": 5.5,
+     "Lisnard": 6.5,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "CNews",
+   "date_texte": "21-22 octobre 2026",
+   "date": "2026-10-22",
+   "echantillon": 973,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 1.0,
+     "Tondelier": 1.0,
+     "Glucksmann": 13.0,
+     "Attal": 4.0,
+     "Philippe": 12.0,
+     "Retailleau": 6.0,
+     "Lisnard": 6.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Politico",
+   "date_texte": "19-22 octobre 2026",
+   "date": "2026-10-22",
+   "echantillon": 2817,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 13.0,
+     "Philippe": 16.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 14.0,
+     "Attal": 12.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 32.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 6.5,
+     "Philippe": 17.0,
+     "Retailleau": 7.0,
+     "Lisnard": 8.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 30.5,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "19-21 octobre 2026",
+   "date": "2026-10-21",
+   "echantillon": 2094,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 12.0,
+     "Philippe": 15.0,
+     "Villepin": 1.0,
+     "Retailleau": 4.0,
+     "Lisnard": 7.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 33.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 14.0,
+     "Attal": 10.0,
+     "Villepin": 2.0,
+     "Retailleau": 5.0,
+     "Lisnard": 8.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 33.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 12.0,
+     "Attal": 5.0,
+     "Philippe": 13.0,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 13.0,
+     "Philippe": 16.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 13.0,
+     "Attal": 11.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 6.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI, Le Figaro et Sud Radio",
+   "date_texte": "17-19 octobre 2026",
+   "date": "2026-10-19",
+   "echantillon": 1928,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.5,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.5,
+     "Attal": 5.0,
+     "Philippe": 12.0,
+     "Retailleau": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.5,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 14.0,
+     "Philippe": 15.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 36.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 16.0,
+     "Attal": 13.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 38.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.0,
+     "Glucksmann": 16.0,
+     "Philippe": 16.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 37.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.0,
+     "Glucksmann": 10.0,
+     "Attal": 6.5,
+     "Philippe": 14.0,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 38.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 12.0,
+     "Attal": 4.0,
+     "Philippe": 12.0,
+     "Villepin": 1.5,
+     "Retailleau": 5.5,
+     "Lisnard": 5.5,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Attal": 5.0,
+     "Philippe": 13.0,
+     "Lisnard": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 12.0,
+     "Attal": 6.0,
+     "Philippe": 12.0,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "14-16 octobre 2026",
+   "date": "2026-10-16",
+   "echantillon": 1701,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 1.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 15.5,
+     "Philippe": 16.5,
+     "Villepin": 2.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 32.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 16.5,
+     "Attal": 10.5,
+     "Villepin": 3.0,
+     "Retailleau": 9.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.5,
+     "Roussel": 1.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 15.0,
+     "Philippe": 15.5,
+     "Retailleau": 6.5,
+     "Lisnard": 5.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 1.5,
+     "Glucksmann": 16.5,
+     "Attal": 9.5,
+     "Retailleau": 9.0,
+     "Lisnard": 6.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 31.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.5,
+     "Roussel": 1.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 15.5,
+     "Attal": 4.5,
+     "Philippe": 13.5,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 32.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 16.0,
+     "Philippe": 16.5,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 33.5,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Le Point",
+   "date_texte": "14-15 octobre 2026",
+   "date": "2026-10-15",
+   "echantillon": 1263,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.0,
+     "Roussel": 1.5,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.0,
+     "Philippe": 17.0,
+     "Retailleau": 7.0,
+     "Lisnard": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 12.0,
+     "Philippe": 20.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 35.5,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 20.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 16.0,
+     "Retailleau": 17.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 34.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 20.5,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 16.0,
+     "Lisnard": 17.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 20.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 13.5,
+     "Attal": 17.0,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 35.5,
+     "Zemmour": 5.5
+    }
+   ]
+  },
+  {
+   "institut": "YouGov",
+   "commanditaire": "Le HuffPost",
+   "date_texte": "12-15 octobre 2026",
+   "date": "2026-10-15",
+   "echantillon": 1094,
+   "hypotheses": [
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.0,
+     "Glucksmann": 12.0,
+     "Attal": 6.0,
+     "Philippe": 10.0,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.0,
+     "Glucksmann": 14.0,
+     "Attal": 10.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 37.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.0,
+     "Glucksmann": 13.0,
+     "Philippe": 13.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.0,
+     "Glucksmann": 9.0,
+     "Philippe": 15.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 37.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 13.0,
+     "Roussel": 2.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 12.0,
+     "Attal": 6.0,
+     "Philippe": 8.0,
+     "Villepin": 1.0,
+     "Retailleau": 5.0,
+     "Lisnard": 4.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "CNews",
+   "date_texte": "13-14 octobre 2026",
+   "date": "2026-10-14",
+   "echantillon": 1043,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 13.0,
+     "Attal": 5.0,
+     "Philippe": 12.0,
+     "Retailleau": 6.0,
+     "Lisnard": 4.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Les Échos et Radio Classique",
+   "date_texte": "13-14 octobre 2026",
+   "date": "2026-10-14",
+   "echantillon": 1001,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 13.0,
+     "Attal": 7.0,
+     "Philippe": 12.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 16.0,
+     "Attal": 11.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 15.0,
+     "Philippe": 15.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI et Sud Radio",
+   "date_texte": "12-14 octobre 2026",
+   "date": "2026-10-14",
+   "echantillon": 1390,
+   "hypotheses": [
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.5,
+     "Attal": 5.0,
+     "Philippe": 13.0,
+     "Villepin": 1.5,
+     "Retailleau": 5.0,
+     "Lisnard": 6.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 32.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.0,
+     "Glucksmann": 16.0,
+     "Attal": 13.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 13.5,
+     "Philippe": 18.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.0,
+     "Glucksmann": 14.0,
+     "Attal": 6.0,
+     "Philippe": 14.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "5-8 octobre 2026",
+   "date": "2026-10-08",
+   "echantillon": 2004,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 7.0,
+     "Attal": 12.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.0,
+     "Philippe": 17.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 12.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 17.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 10.0,
+     "Attal": 5.0,
+     "Philippe": 13.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Odoxa",
+   "commanditaire": "la presse régionale, Public Sénat et Le Nouvel Obs",
+   "date_texte": "24 septembre - 7 octobre 2026",
+   "date": "2026-10-07",
+   "echantillon": 12005,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.5,
+     "Philippe": 17.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.5,
+     "Roussel": 2.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 10.5,
+     "Attal": 11.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 38.0,
+     "Zemmour": 4.5
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI, Le Figaro et Sud Radio",
+   "date_texte": "25-29 septembre 2026",
+   "date": "2026-09-29",
+   "echantillon": 1527,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 8.0,
+     "Philippe": 16.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Philippe": 21.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 33.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 13.0,
+     "Attal": 15.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.5,
+     "Glucksmann": 4.0,
+     "Attal": 17.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.5,
+     "Tondelier": 5.0,
+     "Glucksmann": 3.0,
+     "Philippe": 23.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.0,
+     "Glucksmann": 3.0,
+     "Philippe": 24.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.5,
+     "Tondelier": 5.5,
+     "Glucksmann": 3.0,
+     "Philippe": 23.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.5,
+     "Tondelier": 6.0,
+     "Glucksmann": 1.0,
+     "Philippe": 23.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 2.5,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Philippe": 22.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 14.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 7.0,
+     "Philippe": 15.0,
+     "Retailleau": 5.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 31.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "22-24 septembre 2026",
+   "date": "2026-09-24",
+   "echantillon": 1974,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Attal": 13.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.0,
+     "Philippe": 16.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 12.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 16.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Attal": 5.0,
+     "Philippe": 13.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "YouGov",
+   "commanditaire": "Le HuffPost",
+   "date_texte": "17-21 septembre 2026",
+   "date": "2026-09-21",
+   "echantillon": 1103,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 8.0,
+     "Attal": 9.0,
+     "Philippe": 12.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 3.0,
+     "Philippe": 13.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 14.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 3.0,
+     "Tondelier": 7.0,
+     "Philippe": 17.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 5.0,
+     "Attal": 9.0,
+     "Philippe": 12.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 1.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 5.0,
+     "Attal": 8.0,
+     "Philippe": 10.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Politico",
+   "date_texte": "15-16 septembre 2026",
+   "date": "2026-09-16",
+   "echantillon": 1943,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 19.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 12.0,
+     "Philippe": 19.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 20.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.5,
+     "Glucksmann": 14.0,
+     "Attal": 13.5,
+     "Retailleau": 9.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 19.5,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 7.5,
+     "Philippe": 19.5,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 4.0,
+     "Le Pen": 30.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "le Parti du vote blanc",
+   "date_texte": "9-11 septembre 2026",
+   "date": "2026-09-11",
+   "echantillon": 1548,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 7.0,
+     "Philippe": 14.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "CNews",
+   "date_texte": "9-10 septembre 2026",
+   "date": "2026-09-10",
+   "echantillon": 1001,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 7.0,
+     "Attal": 8.0,
+     "Philippe": 16.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 2.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 4.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 3.0,
+     "Attal": 8.0,
+     "Philippe": 16.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 2.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 7.0,
+     "Philippe": 15.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 2.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "8-10 septembre 2026",
+   "date": "2026-09-10",
+   "echantillon": 2052,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.0,
+     "Attal": 15.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.0,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 12.0,
+     "Attal": 14.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 17.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 8.0,
+     "Philippe": 14.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Les Échos et Radio Classique",
+   "date_texte": "8-9 septembre 2026",
+   "date": "2026-09-09",
+   "echantillon": 1001,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 9.0,
+     "Attal": 8.0,
+     "Philippe": 15.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Attal": 14.0,
+     "Retailleau": 12.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 1.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 19.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ipsos",
+   "commanditaire": "le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
+   "date_texte": "3-9 septembre 2026",
+   "date": "2026-09-09",
+   "echantillon": 13060,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.5,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.5,
+     "Attal": 6.0,
+     "Philippe": 14.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.5,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.5,
+     "Philippe": 17.5,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.5,
+     "Roussel": 2.5,
+     "Tondelier": 4.5,
+     "Glucksmann": 13.5,
+     "Attal": 13.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.5,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 4.5,
+     "Attal": 7.5,
+     "Philippe": 16.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.5,
+     "Roussel": 3.5,
+     "Tondelier": 5.5,
+     "Glucksmann": 5.0,
+     "Philippe": 21.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 3.5,
+     "Tondelier": 5.5,
+     "Glucksmann": 5.5,
+     "Attal": 15.5,
+     "Retailleau": 10.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 35.0,
+     "Zemmour": 4.5
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Sébastien Bonnal",
+   "date_texte": "2-4 septembre 2026",
+   "date": "2026-09-04",
+   "echantillon": 1034,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 12.0,
+     "Attal": 7.0,
+     "Philippe": 15.0,
+     "Retailleau": 7.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Le Journal du dimanche",
+   "date_texte": "2-3 septembre 2026",
+   "date": "2026-09-03",
+   "echantillon": 1003,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 13.0,
+     "Attal": 13.0,
+     "Retailleau": 11.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Philippe": 20.0,
+     "Retailleau": 8.0,
+     "Le Pen": 33.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 7.0,
+     "Philippe": 15.0,
+     "Retailleau": 7.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Ipsos",
+   "commanditaire": "Le Parisien",
+   "date_texte": "31 août - 2 septembre 2026",
+   "date": "2026-09-02",
+   "echantillon": 1500,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 11.5,
+     "Attal": 7.5,
+     "Philippe": 14.5,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Philippe": 19.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 14.0,
+     "Attal": 14.0,
+     "Retailleau": 9.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 4.5,
+     "Attal": 8.5,
+     "Philippe": 16.5,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.5,
+     "Roussel": 3.5,
+     "Tondelier": 5.0,
+     "Glucksmann": 4.5,
+     "Philippe": 22.5,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.5,
+     "Tondelier": 5.5,
+     "Glucksmann": 5.5,
+     "Attal": 15.5,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 36.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Le Point",
+   "date_texte": "31 août - 1 septembre 2026",
+   "date": "2026-09-01",
+   "echantillon": 1711,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 11.5,
+     "Philippe": 18.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 30.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 11.5,
+     "Attal": 13.5,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Glucksmann": 11.0,
+     "Philippe": 17.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 29.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "26-28 août 2026",
+   "date": "2026-08-28",
+   "echantillon": 1501,
+   "hypotheses": [
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 11.5,
+     "Philippe": 17.0,
+     "Retailleau": 6.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 14.0,
+     "Attal": 12.0,
+     "Retailleau": 9.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.5,
+     "Philippe": 19.5,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.0,
+     "Roussel": 4.0,
+     "Glucksmann": 8.0,
+     "Attal": 12.5,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 34.5,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.5,
+     "Roussel": 4.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 3.5,
+     "Philippe": 20.5,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 35.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.5,
+     "Roussel": 3.0,
+     "Glucksmann": 12.5,
+     "Attal": 6.5,
+     "Philippe": 14.5,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI, Le Figaro et Sud Radio",
+   "date_texte": "24-25 août 2026",
+   "date": "2026-08-25",
+   "echantillon": 1598,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 8.0,
+     "Philippe": 14.5,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 33.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 12.0,
+     "Philippe": 18.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 33.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 15.0,
+     "Attal": 14.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Glucksmann": 15.0,
+     "Philippe": 19.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 33.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 18.5,
+     "Glucksmann": 17.0,
+     "Attal": 15.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 19.0,
+     "Glucksmann": 12.0,
+     "Philippe": 21.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 2.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 18.0,
+     "Attal": 6.0,
+     "Retailleau": 12.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "18-19 août 2026",
+   "date": "2026-08-19",
+   "echantillon": 1764,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 8.0,
+     "Attal": 14.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 38.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 8.0,
+     "Philippe": 19.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 15.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 37.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 17.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 17.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Attal": 8.0,
+     "Philippe": 14.0,
+     "Retailleau": 6.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Le Grand Continent",
+   "date_texte": "22-24 juillet 2026",
+   "date": "2026-07-24",
+   "echantillon": 1506,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 18.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 30.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 18.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Attal": 14.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 4.0,
+     "Le Pen": 30.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "9-10 juillet 2026",
+   "date": "2026-07-10",
+   "echantillon": 1503,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 10.5,
+     "Philippe": 16.5,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.5,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 11.0,
+     "Attal": 13.5,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.5,
+     "Roussel": 2.0,
+     "Glucksmann": 9.0,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 2.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.5,
+     "Glucksmann": 8.0,
+     "Attal": 15.5,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.5,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 8.5,
+     "Attal": 7.5,
+     "Philippe": 14.0,
+     "Retailleau": 8.5,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 8.0,
+     "Philippe": 18.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Le Pen": 34.5,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Verian",
+   "commanditaire": "L'Hémicycle",
+   "date_texte": "8-10 juillet 2026",
+   "date": "2026-07-10",
+   "echantillon": 1047,
+   "hypotheses": [
+    {
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Glucksmann": 11.0,
+     "Attal": 8.0,
+     "Philippe": 17.0,
+     "Retailleau": 7.0,
+     "Le Pen": 37.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Les Échos et Radio Classique",
+   "date_texte": "8-9 juillet 2026",
+   "date": "2026-07-09",
+   "echantillon": 963,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 2.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 9.0,
+     "Attal": 7.0,
+     "Philippe": 18.0,
+     "Retailleau": 8.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 10.0,
+     "Attal": 16.0,
+     "Retailleau": 12.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 9.0,
+     "Philippe": 22.0,
+     "Retailleau": 9.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI et Le Figaro",
+   "date_texte": "7-8 juillet 2026",
+   "date": "2026-07-08",
+   "echantillon": 984,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Attal": 15.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 9.0,
+     "Philippe": 19.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "7-8 juillet 2026",
+   "date": "2026-07-08",
+   "echantillon": 1592,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Attal": 16.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 8.0,
+     "Philippe": 20.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 16.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Philippe": 20.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Roussel": 2.0,
+     "Tondelier": 2.0,
+     "Glucksmann": 10.0,
+     "Attal": 8.0,
+     "Philippe": 14.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 1.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI, Le Figaro et Sud Radio",
+   "date_texte": "22-24 juin 2026",
+   "date": "2026-06-24",
+   "echantillon": 1415,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 2.5,
+     "Glucksmann": 9.0,
+     "Attal": 8.0,
+     "Philippe": 14.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 10.0,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 11.0,
+     "Attal": 15.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 37.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 9.0,
+     "Philippe": 20.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 15.0,
+     "Retailleau": 14.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 15.0,
+     "Roussel": 9.0,
+     "Tondelier": 9.0,
+     "Glucksmann": 9.0,
+     "Philippe": 21.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 37.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.0,
+     "Roussel": 11.0,
+     "Tondelier": 11.0,
+     "Glucksmann": 11.0,
+     "Philippe": 20.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.5,
+     "Glucksmann": 8.0,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.5
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "Le Journal du dimanche",
+   "date_texte": "10-11 juin 2026",
+   "date": "2026-06-11",
+   "echantillon": 1001,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 16.0,
+     "Glucksmann": 16.0,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 13.0,
+     "Philippe": 19.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 14.0,
+     "Attal": 14.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ipsos",
+   "commanditaire": "Le Parisien",
+   "date_texte": "27-28 mai 2026",
+   "date": "2026-05-28",
+   "echantillon": 1500,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Attal": 8.5,
+     "Philippe": 13.0,
+     "Retailleau": 7.5,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 33.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Attal": 8.5,
+     "Philippe": 14.0,
+     "Retailleau": 8.5,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 31.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.5,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.0,
+     "Attal": 9.5,
+     "Philippe": 13.5,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.5,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 7.0,
+     "Attal": 9.5,
+     "Philippe": 14.5,
+     "Retailleau": 8.5,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 32.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 14.0,
+     "Attal": 14.5,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 13.0,
+     "Philippe": 17.5,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.5,
+     "Roussel": 3.5,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Attal": 17.5,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.5,
+     "Roussel": 4.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 7.5,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 35.5,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "LCI, Le Figaro et Sud Radio",
+   "date_texte": "26-28 mai 2026",
+   "date": "2026-05-28",
+   "echantillon": 1501,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 9.0,
+     "Attal": 9.0,
+     "Philippe": 14.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 10.0,
+     "Philippe": 18.0,
+     "Villepin": 2.5,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Attal": 16.0,
+     "Villepin": 3.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Philippe": 19.0,
+     "Villepin": 2.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.5,
+     "Glucksmann": 11.5,
+     "Attal": 16.0,
+     "Villepin": 3.0,
+     "Retailleau": 11.5,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 14.0,
+     "Roussel": 4.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Philippe": 20.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.5,
+     "Roussel": 3.5,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Attal": 18.5,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 12.5,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 9.0,
+     "Philippe": 20.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.5,
+     "Roussel": 6.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 4.0,
+     "Philippe": 21.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 35.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 15.0,
+     "Roussel": 11.0,
+     "Tondelier": 11.0,
+     "Glucksmann": 11.0,
+     "Philippe": 22.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 12.0,
+     "Tondelier": 12.0,
+     "Glucksmann": 12.0,
+     "Philippe": 22.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "25-27 mai 2026",
+   "date": "2026-05-27",
+   "echantillon": 1744,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Philippe": 17.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 4.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 14.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Philippe": 19.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 4.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 11.0,
+     "Attal": 15.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Glucksmann": 10.0,
+     "Attal": 9.0,
+     "Philippe": 13.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Odoxa",
+   "commanditaire": "Public Sénat et la presse régionale",
+   "date_texte": "20-21 mai 2026",
+   "date": "2026-05-21",
+   "echantillon": 1005,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 16.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Philippe": 17.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 6.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "28-30 avril 2026",
+   "date": "2026-04-30",
+   "echantillon": 1725,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Philippe": 19.0,
+     "Retailleau": 9.0,
+     "Dupont-Aignan": 1.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Attal": 14.0,
+     "Retailleau": 12.0,
+     "Dupont-Aignan": 1.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Philippe": 19.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 1.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Attal": 14.0,
+     "Retailleau": 13.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "25-27 mars 2026",
+   "date": "2026-03-27",
+   "echantillon": 1504,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 10.5,
+     "Roussel": 3.0,
+     "Tondelier": 4.5,
+     "Glucksmann": 10.5,
+     "Philippe": 20.5,
+     "Villepin": 3.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 11.5,
+     "Roussel": 3.5,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.5,
+     "Philippe": 22.0,
+     "Villepin": 2.5,
+     "Retailleau": 8.5,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 31.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.5,
+     "Glucksmann": 4.5,
+     "Philippe": 25.5,
+     "Villepin": 3.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 38.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.5,
+     "Attal": 11.5,
+     "Villepin": 6.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 12.5,
+     "Attal": 8.0,
+     "Villepin": 5.0,
+     "Retailleau": 8.5,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 38.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 11.0,
+     "Roussel": 3.0,
+     "Tondelier": 8.0,
+     "Glucksmann": 12.0,
+     "Attal": 6.5,
+     "Villepin": 5.5,
+     "Retailleau": 9.5,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 37.5,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Odoxa",
+   "commanditaire": "Public Sénat et la presse régionale",
+   "date_texte": "25-26 mars 2026",
+   "date": "2026-03-26",
+   "echantillon": 1299,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 2.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 10.0,
+     "Philippe": 21.0,
+     "Retailleau": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 10.0,
+     "Philippe": 25.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 38.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "M6 et RTL",
+   "date_texte": "22 mars 2026",
+   "date": "2026-03-22",
+   "echantillon": 1062,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 11.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 14.0,
+     "Philippe": 18.0,
+     "Retailleau": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 11.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 14.0,
+     "Attal": 13.0,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Sud Radio et Le Figaro",
+   "date_texte": "26-27 février 2026",
+   "date": "2026-02-27",
+   "echantillon": 1393,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 11.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 10.0,
+     "Philippe": 16.0,
+     "Villepin": 3.5,
+     "Retailleau": 10.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 10.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 11.0,
+     "Philippe": 16.0,
+     "Villepin": 5.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 10.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 12.0,
+     "Attal": 11.0,
+     "Villepin": 4.0,
+     "Retailleau": 12.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 11.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.5,
+     "Glucksmann": 12.0,
+     "Attal": 10.0,
+     "Villepin": 4.5,
+     "Retailleau": 12.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 10.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Glucksmann": 13.0,
+     "Attal": 8.0,
+     "Villepin": 5.0,
+     "Retailleau": 13.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 37.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 10.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.5,
+     "Glucksmann": 13.0,
+     "Attal": 6.0,
+     "Villepin": 5.0,
+     "Retailleau": 13.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 37.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 12.0,
+     "Roussel": 2.5,
+     "Tondelier": 4.5,
+     "Glucksmann": 11.0,
+     "Philippe": 23.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 37.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 16.0,
+     "Retailleau": 17.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 38.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 11.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 8.0,
+     "Philippe": 18.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 11.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Glucksmann": 5.0,
+     "Philippe": 19.0,
+     "Retailleau": 11.0,
+     "Dupont-Aignan": 3.5,
+     "Candidat RN": 36.0,
+     "Zemmour": 4.5
+    }
+   ]
+  },
+  {
+   "institut": "Odoxa",
+   "commanditaire": "Public Sénat et la presse régionale",
+   "date_texte": "19-20 novembre 2025",
+   "date": "2025-11-20",
+   "echantillon": 1300,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.5,
+     "Candidat PS / PP": 14.5,
+     "Candidat EPR": 11.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 11.0,
+     "Roussel": 3.0,
+     "Tondelier": 6.0,
+     "Candidat PS / PP": 13.5,
+     "Candidat EPR": 17.0,
+     "Candidat LR": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Verian",
+   "commanditaire": "L'Hémicycle",
+   "date_texte": "18-20 novembre 2025",
+   "date": "2025-11-20",
+   "echantillon": 938,
+   "hypotheses": [
+    {
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Candidat PS / PP": 13.0,
+     "Candidat EPR": 17.0,
+     "Candidat LR": 7.5,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.5,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "30-31 octobre 2025",
+   "date": "2025-10-31",
+   "echantillon": 1396,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.5,
+     "Candidat PS / PP": 6.5,
+     "Candidat EPR": 19.0,
+     "Villepin": 4.0,
+     "Candidat LR": 5.5,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.5,
+     "Roussel": 4.5,
+     "Tondelier": 5.5,
+     "Candidat PS / PP": 5.5,
+     "Candidat EPR": 19.5,
+     "Villepin": 4.0,
+     "Candidat LR": 3.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.5,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Candidat PS / PP": 13.0,
+     "Candidat EPR": 7.0,
+     "Villepin": 5.0,
+     "Candidat LR": 8.5,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 37.5,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 11.5,
+     "Roussel": 3.0,
+     "Tondelier": 4.5,
+     "Candidat PS / PP": 12.0,
+     "Candidat EPR": 12.5,
+     "Villepin": 4.0,
+     "Candidat LR": 8.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.5,
+     "Roussel": 3.0,
+     "Tondelier": 4.5,
+     "Candidat PS / PP": 11.0,
+     "Candidat EPR": 15.5,
+     "Villepin": 3.0,
+     "Candidat LR": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.5
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "RTL",
+   "date_texte": "7 octobre 2025",
+   "date": "2025-10-07",
+   "echantillon": 1289,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 12.0,
+     "Candidat EPR": 15.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 1.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 14.0,
+     "Candidat EPR": 12.0,
+     "Candidat LR": 11.0,
+     "Dupont-Aignan": 1.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 12.0,
+     "Candidat EPR": 16.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 1.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 14.0,
+     "Candidat EPR": 12.0,
+     "Candidat LR": 11.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 6.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Le Point",
+   "date_texte": "30 septembre - 1 octobre 2025",
+   "date": "2025-10-01",
+   "echantillon": 1531,
+   "hypotheses": [
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 14.0,
+     "Roussel": 4.0,
+     "Candidat PS / PP": 8.0,
+     "Candidat EPR": 19.5,
+     "Candidat LR": 13.0,
+     "Dupont-Aignan": 4.5,
+     "Candidat RN": 30.0,
+     "Zemmour": 5.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 4.0,
+     "Tondelier": 7.5,
+     "Candidat EPR": 19.5,
+     "Candidat LR": 12.5,
+     "Dupont-Aignan": 4.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 5.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Candidat PS / PP": 15.0,
+     "Candidat EPR": 12.0,
+     "Candidat LR": 14.0,
+     "Dupont-Aignan": 3.5,
+     "Candidat RN": 30.5,
+     "Zemmour": 5.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Candidat PS / PP": 15.0,
+     "Candidat EPR": 15.0,
+     "Candidat LR": 12.0,
+     "Dupont-Aignan": 3.5,
+     "Candidat RN": 30.0,
+     "Zemmour": 5.5
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "L'Opinion et Sud Radio",
+   "date_texte": "24-25 septembre 2025",
+   "date": "2025-09-25",
+   "echantillon": 1127,
+   "hypotheses": [
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Candidat PS / PP": 16.0,
+     "Candidat EPR": 3.0,
+     "Villepin": 6.0,
+     "Candidat LR": 13.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Candidat PS / PP": 16.0,
+     "Candidat EPR": 7.0,
+     "Villepin": 5.0,
+     "Candidat LR": 13.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Candidat PS / PP": 14.0,
+     "Candidat EPR": 10.0,
+     "Villepin": 4.0,
+     "Candidat LR": 12.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 5.0,
+     "Candidat PS / PP": 7.0,
+     "Candidat EPR": 19.0,
+     "Villepin": 4.5,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.5,
+     "Candidat PS / PP": 15.0,
+     "Candidat EPR": 16.0,
+     "Villepin": 4.0,
+     "Candidat LR": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Candidat PS / PP": 15.0,
+     "Candidat EPR": 16.0,
+     "Villepin": 5.0,
+     "Candidat LR": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Figaro et Sud Radio",
+   "date_texte": "19-20 mai 2025",
+   "date": "2025-05-20",
+   "echantillon": 1114,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.5,
+     "Tondelier": 4.5,
+     "Candidat PS / PP": 4.5,
+     "Candidat EPR": 21.0,
+     "Candidat LR": 16.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 13.5,
+     "Roussel": 3.0,
+     "Tondelier": 5.0,
+     "Candidat PS / PP": 4.5,
+     "Candidat EPR": 21.0,
+     "Candidat LR": 16.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "LCI",
+   "date_texte": "19 mai 2025",
+   "date": "2025-05-19",
+   "echantillon": 1217,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 15.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 11.0,
+     "Candidat EPR": 15.0,
+     "Candidat LR": 16.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 11.0,
+     "Candidat EPR": 15.0,
+     "Candidat LR": 17.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 10.0,
+     "Candidat EPR": 21.0,
+     "Candidat LR": 12.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 14.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 10.0,
+     "Candidat EPR": 21.0,
+     "Candidat LR": 13.0,
+     "Candidat RN": 30.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Hexagone",
+   "date_texte": "29-30 avril 2025",
+   "date": "2025-04-30",
+   "echantillon": 1838,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Mélenchon": 10.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Candidat PS / PP": 10.0,
+     "Candidat EPR": 21.0,
+     "Candidat LR": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 10.0,
+     "Roussel": 2.0,
+     "Tondelier": 4.0,
+     "Candidat PS / PP": 10.0,
+     "Candidat EPR": 23.0,
+     "Candidat LR": 4.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 10.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.0,
+     "Candidat PS / PP": 9.0,
+     "Candidat EPR": 15.0,
+     "Villepin": 2.0,
+     "Candidat LR": 7.5,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 10.0,
+     "Roussel": 2.5,
+     "Tondelier": 2.5,
+     "Candidat PS / PP": 10.0,
+     "Candidat EPR": 22.0,
+     "Candidat LR": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 10.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 10.0,
+     "Candidat EPR": 24.0,
+     "Candidat LR": 3.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Mélenchon": 10.0,
+     "Roussel": 2.5,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 11.5,
+     "Candidat EPR": 14.0,
+     "Candidat LR": 14.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Mélenchon": 13.0,
+     "Candidat PS / PP": 15.0,
+     "Candidat EPR": 22.0,
+     "Candidat LR": 9.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 12.0,
+     "Candidat EPR": 26.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 33.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "Regards",
+   "date_texte": "24-25 avril 2025",
+   "date": "2025-04-25",
+   "echantillon": 1189,
+   "hypotheses": [
+    {
+     "Arthaud": 3.0,
+     "Mélenchon": 26.0,
+     "Roussel": 26.0,
+     "Tondelier": 26.0,
+     "Candidat PS / PP": 26.0,
+     "Candidat EPR": 19.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Mélenchon": 8.0,
+     "Roussel": 20.0,
+     "Tondelier": 20.0,
+     "Candidat PS / PP": 20.0,
+     "Candidat EPR": 18.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 3.0,
+     "Mélenchon": 16.0,
+     "Roussel": 16.0,
+     "Tondelier": 16.0,
+     "Candidat PS / PP": 13.0,
+     "Candidat EPR": 17.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Odoxa",
+   "commanditaire": "Public Sénat et la presse régionale",
+   "date_texte": "23-24 avril 2025",
+   "date": "2025-04-24",
+   "echantillon": 1005,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 4.0,
+     "Candidat PS / PP": 12.0,
+     "Candidat EPR": 20.0,
+     "Candidat LR": 9.5,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 31.5,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Mélenchon": 12.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 11.5,
+     "Candidat EPR": 20.5,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "Elabe",
+   "commanditaire": "BFM TV et La Tribune Dimanche",
+   "date_texte": "2-4 avril 2025",
+   "date": "2025-04-04",
+   "echantillon": 1413,
+   "hypotheses": [
+    {
+     "Arthaud": 1.5,
+     "Poutou": 2.0,
+     "Mélenchon": 10.5,
+     "Roussel": 5.5,
+     "Tondelier": 4.5,
+     "Candidat PS / PP": 4.0,
+     "Candidat EPR": 18.0,
+     "Villepin": 5.0,
+     "Candidat LR": 4.5,
+     "Dupont-Aignan": 4.0,
+     "Candidat RN": 35.5,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.5,
+     "Mélenchon": 9.5,
+     "Roussel": 4.5,
+     "Tondelier": 3.5,
+     "Candidat PS / PP": 10.5,
+     "Candidat EPR": 20.5,
+     "Villepin": 2.5,
+     "Candidat LR": 8.5,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 31.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.5,
+     "Mélenchon": 10.0,
+     "Roussel": 5.5,
+     "Tondelier": 6.0,
+     "Candidat PS / PP": 6.0,
+     "Candidat EPR": 23.0,
+     "Candidat LR": 9.0,
+     "Dupont-Aignan": 2.5,
+     "Candidat RN": 31.5,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Mélenchon": 11.0,
+     "Roussel": 5.5,
+     "Tondelier": 6.0,
+     "Candidat PS / PP": 4.0,
+     "Candidat EPR": 18.0,
+     "Candidat LR": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 2.0,
+     "Mélenchon": 9.5,
+     "Roussel": 5.0,
+     "Tondelier": 4.0,
+     "Candidat PS / PP": 10.5,
+     "Candidat EPR": 24.0,
+     "Candidat LR": 4.5,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 33.5,
+     "Zemmour": 3.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Mélenchon": 10.0,
+     "Roussel": 6.0,
+     "Tondelier": 5.5,
+     "Candidat PS / PP": 5.5,
+     "Candidat EPR": 23.5,
+     "Candidat LR": 8.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 32.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "RTL",
+   "date_texte": "31 mars 2025",
+   "date": "2025-03-31",
+   "echantillon": 1162,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Candidat PS / PP": 5.0,
+     "Candidat EPR": 25.0,
+     "Candidat LR": 4.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Tondelier": 4.0,
+     "Candidat PS / PP": 5.0,
+     "Candidat EPR": 23.0,
+     "Candidat LR": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Journal du dimanche",
+   "date_texte": "21-26 mars 2025",
+   "date": "2025-03-26",
+   "echantillon": 1119,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 3.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 5.0,
+     "Candidat EPR": 21.0,
+     "Candidat LR": 11.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 2.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 11.0,
+     "Candidat EPR": 20.0,
+     "Candidat LR": 5.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Mélenchon": 12.0,
+     "Roussel": 4.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 4.0,
+     "Candidat EPR": 25.0,
+     "Candidat LR": 5.0,
+     "Dupont-Aignan": 4.0,
+     "Candidat RN": 36.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Mélenchon": 13.0,
+     "Roussel": 4.0,
+     "Tondelier": 3.0,
+     "Candidat PS / PP": 5.0,
+     "Candidat EPR": 20.0,
+     "Candidat LR": 8.0,
+     "Dupont-Aignan": 3.0,
+     "Candidat RN": 37.0,
+     "Zemmour": 5.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Figaro Magazine et Sud Radio",
+   "date_texte": "6-9 décembre 2024",
+   "date": "2024-12-09",
+   "echantillon": 1101,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 0.5,
+     "Roussel": 3.0,
+     "Mélenchon": 12.0,
+     "Faure": 5.0,
+     "Tondelier": 4.5,
+     "Candidat EPR": 20.0,
+     "Wauquiez": 8.0,
+     "Lassalle": 1.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 38.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 0.5,
+     "Roussel": 3.0,
+     "Mélenchon": 12.0,
+     "Faure": 4.0,
+     "Tondelier": 4.5,
+     "Candidat EPR": 25.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 1.0,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 0.5,
+     "Roussel": 3.0,
+     "Mélenchon": 11.0,
+     "Faure": 7.0,
+     "Tondelier": 4.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 1.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 0.5,
+     "Roussel": 3.0,
+     "Mélenchon": 12.0,
+     "Faure": 4.0,
+     "Tondelier": 5.0,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 6.5,
+     "Lassalle": 1.5,
+     "Dupont-Aignan": 3.5,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "POLLitics",
+   "date_texte": "11-12 septembre 2024",
+   "date": "2024-09-12",
+   "echantillon": 1009,
+   "hypotheses": [
+    {
+     "Arthaud": 0.5,
+     "Poutou": 0.5,
+     "Roussel": 4.0,
+     "Mélenchon": 10.0,
+     "Faure": 14.0,
+     "Tondelier": 1.0,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 5.0,
+     "Le Pen": 35.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Mélenchon": 15.0,
+     "Candidat EPR": 31.0,
+     "Wauquiez": 7.0,
+     "Le Pen": 40.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 0.5,
+     "Roussel": 3.0,
+     "Mélenchon": 10.0,
+     "Faure": 12.0,
+     "Tondelier": 1.0,
+     "Candidat EPR": 23.0,
+     "Wauquiez": 5.0,
+     "Le Pen": 34.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Mélenchon": 14.0,
+     "Candidat EPR": 25.0,
+     "Wauquiez": 6.0,
+     "Le Pen": 38.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 0.5,
+     "Roussel": 4.0,
+     "Mélenchon": 10.0,
+     "Faure": 14.0,
+     "Tondelier": 1.0,
+     "Candidat EPR": 28.0,
+     "Wauquiez": 4.0,
+     "Le Pen": 35.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 0.5,
+     "Roussel": 4.0,
+     "Mélenchon": 10.0,
+     "Faure": 14.0,
+     "Tondelier": 1.0,
+     "Candidat EPR": 27.0,
+     "Wauquiez": 4.0,
+     "Le Pen": 36.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Sud Radio et Le Figaro Magazine",
+   "date_texte": "6-9 septembre 2024",
+   "date": "2024-09-09",
+   "echantillon": 1204,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Roussel": 6.0,
+     "Mélenchon": 10.0,
+     "Faure": 7.0,
+     "Tondelier": 5.0,
+     "Candidat EPR": 22.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Roussel": 6.0,
+     "Mélenchon": 10.0,
+     "Faure": 4.0,
+     "Tondelier": 6.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 1.0,
+     "Roussel": 5.0,
+     "Mélenchon": 9.5,
+     "Faure": 8.0,
+     "Tondelier": 5.0,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 4.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.5,
+     "Roussel": 6.0,
+     "Mélenchon": 9.0,
+     "Faure": 4.0,
+     "Tondelier": 5.0,
+     "Candidat EPR": 27.0,
+     "Wauquiez": 4.0,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 34.0,
+     "Zemmour": 3.5
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "Challenges, M6 et RTL",
+   "date_texte": "7-8 juillet 2024",
+   "date": "2024-07-08",
+   "echantillon": 2496,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 3.0,
+     "Mélenchon": 15.0,
+     "Faure": 14.0,
+     "Tondelier": 3.0,
+     "Candidat EPR": 20.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Roussel": 3.0,
+     "Mélenchon": 15.0,
+     "Faure": 14.0,
+     "Tondelier": 3.0,
+     "Candidat EPR": 22.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 3.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 16.0,
+     "Faure": 6.0,
+     "Tondelier": 4.0,
+     "Candidat EPR": 23.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 4.0,
+     "Mélenchon": 17.0,
+     "Faure": 5.0,
+     "Tondelier": 4.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 4.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Figaro Magazine et Sud Radio",
+   "date_texte": "16-18 avril 2024",
+   "date": "2024-04-18",
+   "echantillon": 1090,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 4.0,
+     "Mélenchon": 14.0,
+     "Faure": 4.0,
+     "Tondelier": 3.0,
+     "Candidat EPR": 20.0,
+     "Wauquiez": 7.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 35.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.5,
+     "Roussel": 4.5,
+     "Mélenchon": 13.0,
+     "Faure": 4.5,
+     "Tondelier": 2.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 34.0,
+     "Zemmour": 5.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.5,
+     "Roussel": 5.0,
+     "Mélenchon": 16.0,
+     "Faure": 4.5,
+     "Tondelier": 2.5,
+     "Candidat EPR": 14.0,
+     "Wauquiez": 8.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 35.0,
+     "Zemmour": 7.0
+    },
+    {
+     "Arthaud": 2.0,
+     "Poutou": 1.5,
+     "Roussel": 6.0,
+     "Mélenchon": 15.0,
+     "Faure": 5.5,
+     "Tondelier": 3.0,
+     "Candidat EPR": 12.0,
+     "Wauquiez": 8.5,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 36.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 7.0,
+     "Faure": 3.5,
+     "Tondelier": 3.0,
+     "Candidat EPR": 25.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 35.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.5,
+     "Mélenchon": 12.0,
+     "Faure": 8.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.0,
+     "Roussel": 5.0,
+     "Mélenchon": 13.0,
+     "Faure": 4.0,
+     "Tondelier": 2.5,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 13.0,
+     "Faure": 3.0,
+     "Tondelier": 2.0,
+     "Candidat EPR": 22.0,
+     "Wauquiez": 8.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 30.0,
+     "Zemmour": 9.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 0.5,
+     "Roussel": 4.5,
+     "Mélenchon": 14.0,
+     "Faure": 3.0,
+     "Tondelier": 2.0,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 1.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 7.0
+    }
+   ]
+  },
+  {
+   "institut": "Cluster17",
+   "commanditaire": "Picardie Debout",
+   "date_texte": "2-5 avril 2024",
+   "date": "2024-04-05",
+   "echantillon": 1713,
+   "hypotheses": [
+    {
+     "Poutou": 2.0,
+     "Roussel": 29.0,
+     "Mélenchon": 29.0,
+     "Faure": 29.0,
+     "Tondelier": 29.0,
+     "Candidat EPR": 25.0,
+     "Wauquiez": 4.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 30.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Poutou": 3.0,
+     "Roussel": 18.0,
+     "Mélenchon": 18.0,
+     "Faure": 18.0,
+     "Tondelier": 18.0,
+     "Candidat EPR": 31.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 4.0,
+     "Le Pen": 32.0,
+     "Zemmour": 7.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Valeurs actuelles",
+   "date_texte": "31 janvier - 1 février 2024",
+   "date": "2024-02-01",
+   "echantillon": 1081,
+   "hypotheses": [
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.5,
+     "Roussel": 4.0,
+     "Mélenchon": 14.0,
+     "Faure": 2.0,
+     "Tondelier": 2.0,
+     "Candidat EPR": 22.0,
+     "Wauquiez": 5.5,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 36.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.5,
+     "Roussel": 4.5,
+     "Mélenchon": 14.0,
+     "Faure": 2.0,
+     "Tondelier": 2.5,
+     "Candidat EPR": 22.0,
+     "Wauquiez": 4.5,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 36.0,
+     "Zemmour": 6.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Journal du dimanche",
+   "date_texte": "9-10 janvier 2024",
+   "date": "2024-01-10",
+   "echantillon": 1144,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 14.5,
+     "Faure": 4.0,
+     "Tondelier": 1.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 28.0,
+     "Zemmour": 9.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 1.5,
+     "Roussel": 6.0,
+     "Mélenchon": 15.0,
+     "Faure": 3.5,
+     "Tondelier": 1.5,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 27.0,
+     "Zemmour": 8.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 2.0,
+     "Roussel": 6.5,
+     "Mélenchon": 14.0,
+     "Faure": 3.5,
+     "Tondelier": 1.5,
+     "Candidat EPR": 23.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 1.5,
+     "Roussel": 6.0,
+     "Mélenchon": 13.0,
+     "Faure": 3.0,
+     "Tondelier": 2.0,
+     "Candidat EPR": 25.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.5
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Figaro Magazine et Sud Radio",
+   "date_texte": "24-25 octobre 2023",
+   "date": "2023-10-25",
+   "echantillon": 1084,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 14.0,
+     "Candidat PS/DVG": 4.0,
+     "Candidat LE": 1.0,
+     "Candidat EPR": 25.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.0,
+     "Roussel": 6.0,
+     "Mélenchon": 14.0,
+     "Candidat PS/DVG": 5.0,
+     "Candidat LE": 2.0,
+     "Candidat EPR": 19.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 4.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.0,
+     "Roussel": 7.0,
+     "Mélenchon": 15.0,
+     "Candidat PS/DVG": 5.5,
+     "Candidat LE": 2.0,
+     "Candidat EPR": 18.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 32.0,
+     "Zemmour": 6.5
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 1.5,
+     "Roussel": 6.0,
+     "Mélenchon": 15.0,
+     "Candidat PS/DVG": 6.0,
+     "Candidat LE": 2.0,
+     "Candidat EPR": 16.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 3.5,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 33.0,
+     "Zemmour": 7.0
+    },
+    {
+     "Arthaud": 1.5,
+     "Poutou": 2.0,
+     "Roussel": 7.5,
+     "Mélenchon": 7.0,
+     "Candidat PS/DVG": 4.0,
+     "Candidat LE": 2.0,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 32.0,
+     "Zemmour": 6.5
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "Challenges",
+   "date_texte": "1-4 septembre 2023",
+   "date": "2023-09-04",
+   "echantillon": 2525,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 5.0,
+     "Candidat LE": 5.0,
+     "Candidat EPR": 22.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 30.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 7.0,
+     "Candidat LE": 5.0,
+     "Candidat EPR": 16.0,
+     "Wauquiez": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 8.0,
+     "Candidat LE": 6.0,
+     "Candidat EPR": 14.0,
+     "Wauquiez": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 8.0,
+     "Candidat LE": 7.0,
+     "Candidat EPR": 12.0,
+     "Wauquiez": 8.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 7.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 9.0,
+     "Candidat LE": 5.0,
+     "Candidat EPR": 11.0,
+     "Wauquiez": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 17.0,
+     "Candidat PS/DVG": 9.0,
+     "Candidat LE": 6.0,
+     "Candidat EPR": 9.0,
+     "Wauquiez": 9.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 10.0,
+     "Candidat LE": 6.0,
+     "Candidat EPR": 8.0,
+     "Wauquiez": 9.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 6.0,
+     "Mélenchon": 17.0,
+     "Candidat PS/DVG": 10.0,
+     "Candidat LE": 7.0,
+     "Candidat EPR": 5.0,
+     "Wauquiez": 10.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 33.0,
+     "Zemmour": 6.0
+    }
+   ]
+  },
+  {
+   "institut": "OpinionWay",
+   "commanditaire": "POLLitics",
+   "date_texte": "12-13 avril 2023",
+   "date": "2023-04-13",
+   "echantillon": 965,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 3.0,
+     "Mélenchon": 17.0,
+     "Candidat PS/DVG": 6.0,
+     "Candidat LE": 2.0,
+     "Candidat EPR": 32.0,
+     "Wauquiez": 7.0,
+     "Le Pen": 23.0,
+     "Zemmour": 9.0
+    }
+   ]
+  },
+  {
+   "institut": "Harris",
+   "commanditaire": "Challenges",
+   "date_texte": "6-7 avril 2023",
+   "date": "2023-04-07",
+   "echantillon": 1320,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 4.0,
+     "Mélenchon": 16.0,
+     "Candidat PS/DVG": 5.0,
+     "Candidat LE": 4.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 30.0,
+     "Zemmour": 7.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 18.0,
+     "Candidat PS/DVG": 7.0,
+     "Candidat LE": 5.0,
+     "Candidat EPR": 16.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 32.0,
+     "Zemmour": 7.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 5.0,
+     "Mélenchon": 19.0,
+     "Candidat PS/DVG": 8.0,
+     "Candidat LE": 5.0,
+     "Candidat EPR": 10.0,
+     "Wauquiez": 7.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 33.0,
+     "Zemmour": 8.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.0,
+     "Roussel": 4.0,
+     "Mélenchon": 17.0,
+     "Candidat PS/DVG": 3.0,
+     "Candidat LE": 4.0,
+     "Candidat EPR": 24.0,
+     "Wauquiez": 5.0,
+     "Dupont-Aignan": 2.0,
+     "Le Pen": 31.0,
+     "Zemmour": 7.0
+    }
+   ]
+  },
+  {
+   "institut": "Ifop",
+   "commanditaire": "Le Figaro Magazine et Sud Radio",
+   "date_texte": "30-31 mars 2023",
+   "date": "2023-03-31",
+   "echantillon": 1105,
+   "hypotheses": [
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.5,
+     "Roussel": 5.0,
+     "Mélenchon": 17.0,
+     "Candidat PS/DVG": 3.0,
+     "Candidat LE": 1.0,
+     "Candidat EPR": 26.0,
+     "Wauquiez": 5.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 2.5,
+     "Le Pen": 29.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.5,
+     "Mélenchon": 22.0,
+     "Candidat EPR": 28.0,
+     "Wauquiez": 4.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 31.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 2.5,
+     "Roussel": 6.0,
+     "Mélenchon": 20.0,
+     "Candidat PS/DVG": 2.0,
+     "Candidat LE": 1.0,
+     "Candidat EPR": 18.0,
+     "Wauquiez": 6.0,
+     "Lassalle": 2.5,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 32.0,
+     "Zemmour": 6.0
+    },
+    {
+     "Arthaud": 0.5,
+     "Poutou": 2.5,
+     "Roussel": 5.0,
+     "Mélenchon": 20.0,
+     "Candidat PS/DVG": 3.0,
+     "Candidat LE": 2.0,
+     "Candidat EPR": 11.0,
+     "Wauquiez": 8.0,
+     "Lassalle": 2.0,
+     "Dupont-Aignan": 4.0,
+     "Le Pen": 35.0,
+     "Zemmour": 7.0
+    },
+    {
+     "Arthaud": 1.0,
+     "Poutou": 1.5,
+     "Roussel": 6.5,
+     "Mélenchon": 20.0,
+     "Candidat PS/DVG": 2.0,
+     "Candidat LE": 1.0,
+     "Candidat EPR": 9.0,
+     "Wauquiez": 10.0,
+     "Lassalle": 3.0,
+     "Dupont-Aignan": 3.0,
+     "Le Pen": 36.0,
+     "Zemmour": 7.0
+    }
+   ]
+  }
+ ]
+}

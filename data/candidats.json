@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "mise_a_jour": "2026-12-12",
+  "source": "Liste de sondages sur l'élection présidentielle française de 2027"
+ },
+ "candidats": [
+  {
+   "nom": "Arthaud",
+   "parti": "LO",
+   "wiki": "Nathalie_Arthaud",
+   "titre_wiki": "Nathalie Arthaud",
+   "description": "femme politique française",
+   "resume": "Nathalie Arthaud, née le 23 février 1970 à Peyrins (Drôme), est une femme politique française, membre de l'organisation trotskiste Lutte ouvrière (LO).",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nathalie_Arthaud_%28LO%29_19-05-2024.jpg/330px-Nathalie_Arthaud_%28LO%29_19-05-2024.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Nathalie_Arthaud"
+  },
+  {
+   "nom": "Attal",
+   "parti": "RE",
+   "wiki": "Gabriel_Attal",
+   "titre_wiki": "Gabriel Attal",
+   "description": "homme d'État français",
+   "resume": "Gabriel Attal, né le 16 mars 1989 à Clamart (Hauts-de-Seine), est un homme d'État français, Premier ministre du 9 janvier au 5 septembre 2024.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gabriel_Attal_2025_%28close_crop%29.jpg/330px-Gabriel_Attal_2025_%28close_crop%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Gabriel_Attal"
+  },
+  {
+   "nom": "Dupont-Aignan",
+   "parti": "DLF",
+   "wiki": "Nicolas_Dupont-Aignan",
+   "titre_wiki": "Nicolas Dupont-Aignan",
+   "description": "homme politique français",
+   "resume": "Nicolas Dupont-Aignan, né le 7 mars 1961 à Paris est un homme politique français.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg/330px-Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Nicolas_Dupont-Aignan"
+  },
+  {
+   "nom": "Glucksmann",
+   "parti": "PP",
+   "wiki": "Raphaël_Glucksmann",
+   "titre_wiki": "Raphaël Glucksmann",
+   "description": "homme politique français et essayiste",
+   "resume": "Raphaël Glucksmann, né le 15 octobre 1979 à Boulogne-Billancourt (Hauts-de-Seine), est un homme politique français, anciennement réalisateur de documentaire et journaliste.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg/330px-1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
+  },
+  {
+   "nom": "Le Pen",
+   "parti": "RN",
+   "wiki": "Marine_Le_Pen",
+   "titre_wiki": "Marine Le Pen",
+   "description": "femme politique française",
+   "resume": "Marine Le Pen, née le 5 août 1968 à Neuilly-sur-Seine (Hauts-de-Seine), est une femme politique française. Quatre fois candidate à l'élection présidentielle, elle est la figure principale du Front national (FN) renommé Rassemblement national (RN), le principal parti d'extrême droite en France, qu'elle dirige de 2011 à 2021.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg/330px-Marine_Le_Pen_2025_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
+  },
+  {
+   "nom": "Lisnard",
+   "parti": "NE",
+   "wiki": "David_Lisnard",
+   "titre_wiki": "David Lisnard",
+   "description": "homme politique français",
+   "resume": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/David_Lisnard"
+  },
+  {
+   "nom": "Mélenchon",
+   "parti": "LFI",
+   "wiki": "Jean-Luc_Mélenchon",
+   "titre_wiki": "Jean-Luc Mélenchon",
+   "description": "homme politique français",
+   "resume": "Jean-Luc Mélenchon, né le 19 août 1951 à Tanger au Maroc, est un homme politique français. Quatre fois candidat à l'élection présidentielle, il est le fondateur et la figure principale du parti La France insoumise (LFI), souvent considéré comme relevant de la gauche radicale et classé à gauche, voire à l'extrême gauche.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg/330px-Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
+  },
+  {
+   "nom": "Philippe",
+   "parti": "HOR",
+   "wiki": "Édouard_Philippe",
+   "titre_wiki": "Édouard Philippe",
+   "description": "homme d'État français",
+   "resume": "Édouard Philippe, né le 28 novembre 1970 à Rouen (Seine-Maritime), est un homme d'État français. Il est Premier ministre du 15 mai 2017 au 3 juillet 2020.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Edouard_Philippe_3x4_crop.jpg/330px-Edouard_Philippe_3x4_crop.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/%C3%89douard_Philippe"
+  },
+  {
+   "nom": "Retailleau",
+   "parti": "LR",
+   "wiki": "Bruno_Retailleau",
+   "titre_wiki": "Bruno Retailleau",
+   "description": "homme politique français",
+   "resume": "Bruno Retailleau, né le 20 novembre 1960 à Cholet (Maine-et-Loire), est un homme politique français. Il est ministre de l'Intérieur du 21 septembre 2024 au 12 octobre 2025 dans les gouvernements Barnier, Bayrou et Lecornu I.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg/330px-Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Bruno_Retailleau"
+  },
+  {
+   "nom": "Roussel",
+   "parti": "PCF",
+   "wiki": "Fabien_Roussel",
+   "titre_wiki": "Fabien Roussel",
+   "description": "homme politique français",
+   "resume": "Fabien Roussel, né le 16 avril 1969 à Béthune (Pas-de-Calais), est un homme politique français.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Roussel_Fabien_1.jpg/330px-Roussel_Fabien_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Fabien_Roussel"
+  },
+  {
+   "nom": "Tondelier",
+   "parti": "LE",
+   "wiki": "Marine_Tondelier",
+   "titre_wiki": "Marine Tondelier",
+   "description": "femme politique française",
+   "resume": "Marine Tondelier, née le 23 août 1986 à Bois-Bernard (Pas-de-Calais), est une femme politique française écologiste.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Huma2023MarineTondelier_%28cropped%29.jpg/330px-Huma2023MarineTondelier_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Marine_Tondelier"
+  },
+  {
+   "nom": "Villepin",
+   "parti": "LFH",
+   "wiki": "Dominique_de_Villepin",
+   "titre_wiki": "Dominique de Villepin",
+   "description": "diplomate, écrivain et homme d'État français",
+   "resume": "Dominique Galouzeau de Villepin, dit Dominique de Villepin, né le 14 novembre 1953 à Rabat, est un homme d'État français, Premier ministre du 31 mai 2005 au 17 mai 2007.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg/330px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin"
+  },
+  {
+   "nom": "Zemmour",
+   "parti": "REC",
+   "wiki": "Éric_Zemmour",
+   "titre_wiki": "Éric Zemmour",
+   "description": "journaliste, écrivain et homme politique français",
+   "resume": "Éric Zemmour, né le 31 août 1958 à Montreuil (Seine), est un journaliste, écrivain, essayiste, éditorialiste, chroniqueur, polémiste et homme politique français d'extrême droite.",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg/330px-Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url_wiki": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour"
+  }
+ ]
+}
