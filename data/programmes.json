@@ -1407,8 +1407,8 @@
    "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
   },
   "Tondelier": {
-   "statut": "candidat déclaré",
-   "statut_source_url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
+   "statut": "a renoncé",
+   "statut_source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
    "programme_officiel_url": "",
    "themes": {
     "Économie et emploi": [
@@ -1537,8 +1537,8 @@
      }
     ]
    },
-   "note": "Les adhérents des Écologistes votent du 10 au 13 décembre 2026 sur un accord de coalition avec LFI. S'il est approuvé, elle retirera sa candidature et soutiendra Jean-Luc Mélenchon.",
-   "mis_a_jour": "2026-12-12",
+   "note": "Le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % (participation : 75 %) l'accord de coalition avec LFI, qui prévoit qu'elle renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon. Les propositions ci-dessous sont celles qu'elle défendait avant cet accord.",
+   "mis_a_jour": "2026-12-13",
    "modele": "Claude Opus 5.5 (Claude Code, recherche web)"
   },
   "Villepin": {
